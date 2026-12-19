@@ -1,0 +1,66 @@
+[
+  {
+    "code": "Kolda-03",
+    "nom": "Rucher de Kolda",
+    "ville": "Kolda",
+    "pays": "Sénégal",
+    "longitude": -14.95,
+    "latitude": 12.88
+  },
+  {
+    "code": "Dakar-01",
+    "nom": "Rucher de Dakar",
+    "ville": "Dakar",
+    "pays": "Sénégal",
+    "longitude": -17.45,
+    "latitude": 14.69
+  },
+  {
+    "code": "Ziguinchor-01",
+    "nom": "Rucher de Ziguinchor",
+    "ville": "Ziguinchor",
+    "pays": "Sénégal",
+    "longitude": -16.27,
+    "latitude": 12.58
+  },
+  {
+    "code": "Abidjan-02",
+    "nom": "Rucher d'Abidjan",
+    "ville": "Abidjan",
+    "pays": "Côte d'Ivoire",
+    "longitude": -4.02,
+    "latitude": 5.35
+  },
+  {
+    "code": "Bouake-01",
+    "nom": "Rucher de Bouaké",
+    "ville": "Bouaké",
+    "pays": "Côte d'Ivoire",
+    "longitude": -5.03,
+    "latitude": 7.69
+  },
+  {
+    "code": "Douala-01",
+    "nom": "Rucher de Douala",
+    "ville": "Douala",
+    "pays": "Cameroun",
+    "longitude": 9.7,
+    "latitude": 4.05
+  },
+  {
+    "code": "Yaounde-01",
+    "nom": "Rucher d'Yaoundé",
+    "ville": "Yaoundé",
+    "pays": "Cameroun",
+    "longitude": 11.52,
+    "latitude": 3.87
+  },
+  {
+    "code": "Bafoussam-01",
+    "nom": "Rucher de Bafoussam",
+    "ville": "Bafoussam",
+    "pays": "Cameroun",
+    "longitude": 10.42,
+    "latitude": 5.48
+  }
+]

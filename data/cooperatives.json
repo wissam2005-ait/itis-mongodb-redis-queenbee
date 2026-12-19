@@ -1,0 +1,177 @@
+[
+  {
+    "code": "COOP-01",
+    "nom": "Cooperative apicole de Kolda 1",
+    "site_code": "Kolda-03",
+    "pays": "Sénégal",
+    "date_creation": "2013-06-17"
+  },
+  {
+    "code": "COOP-02",
+    "nom": "Cooperative apicole de Kolda 2",
+    "site_code": "Kolda-03",
+    "pays": "Sénégal",
+    "date_creation": "2020-11-28"
+  },
+  {
+    "code": "COOP-03",
+    "nom": "Cooperative apicole de Kolda 3",
+    "site_code": "Kolda-03",
+    "pays": "Sénégal",
+    "date_creation": "2013-04-20"
+  },
+  {
+    "code": "COOP-04",
+    "nom": "Cooperative apicole de Kolda 4",
+    "site_code": "Kolda-03",
+    "pays": "Sénégal",
+    "date_creation": "2021-09-14"
+  },
+  {
+    "code": "COOP-05",
+    "nom": "Cooperative apicole de Dakar 1",
+    "site_code": "Dakar-01",
+    "pays": "Sénégal",
+    "date_creation": "2021-09-27"
+  },
+  {
+    "code": "COOP-06",
+    "nom": "Cooperative apicole de Dakar 2",
+    "site_code": "Dakar-01",
+    "pays": "Sénégal",
+    "date_creation": "2023-08-25"
+  },
+  {
+    "code": "COOP-07",
+    "nom": "Cooperative apicole de Dakar 3",
+    "site_code": "Dakar-01",
+    "pays": "Sénégal",
+    "date_creation": "2021-08-08"
+  },
+  {
+    "code": "COOP-08",
+    "nom": "Cooperative apicole de Ziguinchor 1",
+    "site_code": "Ziguinchor-01",
+    "pays": "Sénégal",
+    "date_creation": "2012-10-03"
+  },
+  {
+    "code": "COOP-09",
+    "nom": "Cooperative apicole de Ziguinchor 2",
+    "site_code": "Ziguinchor-01",
+    "pays": "Sénégal",
+    "date_creation": "2013-05-27"
+  },
+  {
+    "code": "COOP-10",
+    "nom": "Cooperative apicole de Ziguinchor 3",
+    "site_code": "Ziguinchor-01",
+    "pays": "Sénégal",
+    "date_creation": "2013-08-01"
+  },
+  {
+    "code": "COOP-11",
+    "nom": "Cooperative apicole de Abidjan 1",
+    "site_code": "Abidjan-02",
+    "pays": "Côte d'Ivoire",
+    "date_creation": "2022-08-22"
+  },
+  {
+    "code": "COOP-12",
+    "nom": "Cooperative apicole de Abidjan 2",
+    "site_code": "Abidjan-02",
+    "pays": "Côte d'Ivoire",
+    "date_creation": "2017-04-13"
+  },
+  {
+    "code": "COOP-13",
+    "nom": "Cooperative apicole de Abidjan 3",
+    "site_code": "Abidjan-02",
+    "pays": "Côte d'Ivoire",
+    "date_creation": "2016-06-12"
+  },
+  {
+    "code": "COOP-14",
+    "nom": "Cooperative apicole de Bouake 1",
+    "site_code": "Bouake-01",
+    "pays": "Côte d'Ivoire",
+    "date_creation": "2018-12-17"
+  },
+  {
+    "code": "COOP-15",
+    "nom": "Cooperative apicole de Bouake 2",
+    "site_code": "Bouake-01",
+    "pays": "Côte d'Ivoire",
+    "date_creation": "2022-02-24"
+  },
+  {
+    "code": "COOP-16",
+    "nom": "Cooperative apicole de Bouake 3",
+    "site_code": "Bouake-01",
+    "pays": "Côte d'Ivoire",
+    "date_creation": "2017-02-18"
+  },
+  {
+    "code": "COOP-17",
+    "nom": "Cooperative apicole de Douala 1",
+    "site_code": "Douala-01",
+    "pays": "Cameroun",
+    "date_creation": "2020-05-10"
+  },
+  {
+    "code": "COOP-18",
+    "nom": "Cooperative apicole de Douala 2",
+    "site_code": "Douala-01",
+    "pays": "Cameroun",
+    "date_creation": "2019-03-21"
+  },
+  {
+    "code": "COOP-19",
+    "nom": "Cooperative apicole de Douala 3",
+    "site_code": "Douala-01",
+    "pays": "Cameroun",
+    "date_creation": "2023-12-19"
+  },
+  {
+    "code": "COOP-20",
+    "nom": "Cooperative apicole de Yaounde 1",
+    "site_code": "Yaounde-01",
+    "pays": "Cameroun",
+    "date_creation": "2016-01-28"
+  },
+  {
+    "code": "COOP-21",
+    "nom": "Cooperative apicole de Yaounde 2",
+    "site_code": "Yaounde-01",
+    "pays": "Cameroun",
+    "date_creation": "2023-06-12"
+  },
+  {
+    "code": "COOP-22",
+    "nom": "Cooperative apicole de Yaounde 3",
+    "site_code": "Yaounde-01",
+    "pays": "Cameroun",
+    "date_creation": "2019-07-03"
+  },
+  {
+    "code": "COOP-23",
+    "nom": "Cooperative apicole de Bafoussam 1",
+    "site_code": "Bafoussam-01",
+    "pays": "Cameroun",
+    "date_creation": "2018-10-18"
+  },
+  {
+    "code": "COOP-24",
+    "nom": "Cooperative apicole de Bafoussam 2",
+    "site_code": "Bafoussam-01",
+    "pays": "Cameroun",
+    "date_creation": "2019-02-14"
+  },
+  {
+    "code": "COOP-25",
+    "nom": "Cooperative apicole de Bafoussam 3",
+    "site_code": "Bafoussam-01",
+    "pays": "Cameroun",
+    "date_creation": "2020-10-16"
+  }
+]

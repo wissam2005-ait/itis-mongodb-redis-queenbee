@@ -1,0 +1,7992 @@
+[
+  {
+    "code": "RU-2001",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "5a9cfa08-41be-5445-a016-1c6f5bf41d9a",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-05-08",
+    "tags": [
+      "ombre",
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.96145,
+        12.8663
+      ]
+    }
+  },
+  {
+    "code": "RU-2002",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "0099b4ee-ee06-5f05-b811-66d0e262232d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-01-16",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.98176,
+        12.90054
+      ]
+    }
+  },
+  {
+    "code": "RU-2003",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "ddae7a5e-ba65-519a-a3f7-52fd7c35964f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-03-17",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.96219,
+        12.87287
+      ]
+    }
+  },
+  {
+    "code": "RU-2004",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "d0076095-9224-5a96-999b-f3eac2933825",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-11-16",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.97743,
+        12.89195
+      ]
+    }
+  },
+  {
+    "code": "RU-2005",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "5a9cfa08-41be-5445-a016-1c6f5bf41d9a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-06-23",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93163,
+        12.87908
+      ]
+    }
+  },
+  {
+    "code": "RU-2006",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "627a55ca-1de5-5631-a9ad-37129ba891ad",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-12-07",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.98412,
+        12.89306
+      ]
+    }
+  },
+  {
+    "code": "RU-2007",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "d6c3e554-8073-5a73-b0a3-042174cd436a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-04-21",
+    "tags": [
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.96186,
+        12.85582
+      ]
+    }
+  },
+  {
+    "code": "RU-2008",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "674f03da-0be2-507f-bf02-af65a1ef08ea",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-01",
+    "tags": [
+      "humide",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.94206,
+        12.87857
+      ]
+    }
+  },
+  {
+    "code": "RU-2009",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "5a9cfa08-41be-5445-a016-1c6f5bf41d9a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-03-18",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.92658,
+        12.84425
+      ]
+    }
+  },
+  {
+    "code": "RU-2010",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "39e1b0c7-6560-5932-94e8-5730a44d0185",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-05-22",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.97422,
+        12.86083
+      ]
+    }
+  },
+  {
+    "code": "RU-2011",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "2ca65b52-756a-5c23-9877-a90618053ea6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-01-03",
+    "tags": [
+      "colline",
+      "foret",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.98031,
+        12.87119
+      ]
+    }
+  },
+  {
+    "code": "RU-2012",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "7c8cc8c3-c970-5eaf-bc70-c28c80f7e33a",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-10-16",
+    "tags": [
+      "colline",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.9908,
+        12.86297
+      ]
+    }
+  },
+  {
+    "code": "RU-2013",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "cbf29fca-2776-5d30-b7d1-84741aa287da",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-05-01",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93663,
+        12.89013
+      ]
+    }
+  },
+  {
+    "code": "RU-2014",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "0099b4ee-ee06-5f05-b811-66d0e262232d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-08-08",
+    "tags": [
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.98974,
+        12.8749
+      ]
+    }
+  },
+  {
+    "code": "RU-2015",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "ddae7a5e-ba65-519a-a3f7-52fd7c35964f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-08-08",
+    "tags": [
+      "ombre",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.97911,
+        12.87748
+      ]
+    }
+  },
+  {
+    "code": "RU-2016",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "7c8cc8c3-c970-5eaf-bc70-c28c80f7e33a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-01-16",
+    "tags": [
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.98443,
+        12.85918
+      ]
+    }
+  },
+  {
+    "code": "RU-2017",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "f72baa33-3916-50c5-bc84-ca9fb0b5b325",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-11",
+    "tags": [
+      "colline",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.98881,
+        12.8729
+      ]
+    }
+  },
+  {
+    "code": "RU-2018",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "278bd5f4-5d27-57f8-8f16-ecedf825dfc0",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-10-12",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93125,
+        12.86042
+      ]
+    }
+  },
+  {
+    "code": "RU-2019",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "2ca65b52-756a-5c23-9877-a90618053ea6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-07-01",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.98318,
+        12.8889
+      ]
+    }
+  },
+  {
+    "code": "RU-2020",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "d0076095-9224-5a96-999b-f3eac2933825",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-06-03",
+    "tags": [
+      "colline",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.94988,
+        12.86982
+      ]
+    }
+  },
+  {
+    "code": "RU-2021",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "cbf29fca-2776-5d30-b7d1-84741aa287da",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-11-02",
+    "tags": [
+      "colline",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93818,
+        12.86237
+      ]
+    }
+  },
+  {
+    "code": "RU-2022",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "278bd5f4-5d27-57f8-8f16-ecedf825dfc0",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-03",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.91308,
+        12.85458
+      ]
+    }
+  },
+  {
+    "code": "RU-2023",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "2ca65b52-756a-5c23-9877-a90618053ea6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-02-23",
+    "tags": [
+      "foret",
+      "humide",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.92561,
+        12.88109
+      ]
+    }
+  },
+  {
+    "code": "RU-2024",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "d0076095-9224-5a96-999b-f3eac2933825",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-09-12",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.98186,
+        12.86197
+      ]
+    }
+  },
+  {
+    "code": "RU-2025",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "cbf29fca-2776-5d30-b7d1-84741aa287da",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-07-18",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.9253,
+        12.89475
+      ]
+    }
+  },
+  {
+    "code": "RU-2026",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "278bd5f4-5d27-57f8-8f16-ecedf825dfc0",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-04-17",
+    "tags": [
+      "foret",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93351,
+        12.91333
+      ]
+    }
+  },
+  {
+    "code": "RU-2027",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "3e6b9f72-4f18-500a-873e-429b355adf04",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-06-03",
+    "tags": [
+      "proche-eau",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.97562,
+        12.84296
+      ]
+    }
+  },
+  {
+    "code": "RU-2028",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "d0076095-9224-5a96-999b-f3eac2933825",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-08-18",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.92128,
+        12.8504
+      ]
+    }
+  },
+  {
+    "code": "RU-2029",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "5a9cfa08-41be-5445-a016-1c6f5bf41d9a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-06-17",
+    "tags": [
+      "colline",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.9513,
+        12.8812
+      ]
+    }
+  },
+  {
+    "code": "RU-2030",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "627a55ca-1de5-5631-a9ad-37129ba891ad",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-10-22",
+    "tags": [
+      "foret",
+      "plaine",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.94719,
+        12.91622
+      ]
+    }
+  },
+  {
+    "code": "RU-2031",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "ddae7a5e-ba65-519a-a3f7-52fd7c35964f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-10-04",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.91682,
+        12.87434
+      ]
+    }
+  },
+  {
+    "code": "RU-2032",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "7c8cc8c3-c970-5eaf-bc70-c28c80f7e33a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-03-01",
+    "tags": [
+      "foret",
+      "humide",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.92837,
+        12.91283
+      ]
+    }
+  },
+  {
+    "code": "RU-2033",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "5a9cfa08-41be-5445-a016-1c6f5bf41d9a",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-03-13",
+    "tags": [
+      "colline",
+      "foret",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.95038,
+        12.90876
+      ]
+    }
+  },
+  {
+    "code": "RU-2034",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "0099b4ee-ee06-5f05-b811-66d0e262232d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-07-09",
+    "tags": [
+      "foret",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.94772,
+        12.89554
+      ]
+    }
+  },
+  {
+    "code": "RU-2035",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "3e6b9f72-4f18-500a-873e-429b355adf04",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-06-27",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.95151,
+        12.85748
+      ]
+    }
+  },
+  {
+    "code": "RU-2036",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "d0076095-9224-5a96-999b-f3eac2933825",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-04-28",
+    "tags": [
+      "plaine",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.91451,
+        12.88674
+      ]
+    }
+  },
+  {
+    "code": "RU-2037",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "669d5501-22b2-5c49-a246-d1c0459eefc7",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-04-20",
+    "tags": [
+      "foret",
+      "plaine",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.96105,
+        12.88948
+      ]
+    }
+  },
+  {
+    "code": "RU-2038",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "627a55ca-1de5-5631-a9ad-37129ba891ad",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-10",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93424,
+        12.86271
+      ]
+    }
+  },
+  {
+    "code": "RU-2039",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "d6c3e554-8073-5a73-b0a3-042174cd436a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-11-16",
+    "tags": [
+      "colline",
+      "foret",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93541,
+        12.85982
+      ]
+    }
+  },
+  {
+    "code": "RU-2040",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "674f03da-0be2-507f-bf02-af65a1ef08ea",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-07-08",
+    "tags": [
+      "foret",
+      "humide",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.95722,
+        12.87511
+      ]
+    }
+  },
+  {
+    "code": "RU-2041",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "669d5501-22b2-5c49-a246-d1c0459eefc7",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-09-08",
+    "tags": [
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.9137,
+        12.87015
+      ]
+    }
+  },
+  {
+    "code": "RU-2042",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "0099b4ee-ee06-5f05-b811-66d0e262232d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-10-13",
+    "tags": [
+      "colline",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.97546,
+        12.90122
+      ]
+    }
+  },
+  {
+    "code": "RU-2043",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "3e6b9f72-4f18-500a-873e-429b355adf04",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-07-17",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93978,
+        12.89949
+      ]
+    }
+  },
+  {
+    "code": "RU-2044",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "e2ce373b-0b38-55f5-b4d8-60054cee6ea3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-07-04",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.94298,
+        12.88402
+      ]
+    }
+  },
+  {
+    "code": "RU-2045",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "cbf29fca-2776-5d30-b7d1-84741aa287da",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-06-22",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.9629,
+        12.90621
+      ]
+    }
+  },
+  {
+    "code": "RU-2046",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "39e1b0c7-6560-5932-94e8-5730a44d0185",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-11",
+    "tags": [
+      "colline",
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.92033,
+        12.90089
+      ]
+    }
+  },
+  {
+    "code": "RU-2047",
+    "site": "Kolda-03",
+    "cooperative": "COOP-03",
+    "apiculteur_id": "3e6b9f72-4f18-500a-873e-429b355adf04",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-25",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93393,
+        12.90139
+      ]
+    }
+  },
+  {
+    "code": "RU-2048",
+    "site": "Kolda-03",
+    "cooperative": "COOP-04",
+    "apiculteur_id": "e2ce373b-0b38-55f5-b4d8-60054cee6ea3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-15",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.95646,
+        12.88146
+      ]
+    }
+  },
+  {
+    "code": "RU-2049",
+    "site": "Kolda-03",
+    "cooperative": "COOP-01",
+    "apiculteur_id": "5a9cfa08-41be-5445-a016-1c6f5bf41d9a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-12-18",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.9886,
+        12.90467
+      ]
+    }
+  },
+  {
+    "code": "RU-2050",
+    "site": "Kolda-03",
+    "cooperative": "COOP-02",
+    "apiculteur_id": "278bd5f4-5d27-57f8-8f16-ecedf825dfc0",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-05-09",
+    "tags": [
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -14.93666,
+        12.90326
+      ]
+    }
+  },
+  {
+    "code": "RU-2051",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "f5e0dcaa-b9b1-5573-81df-139e4030046c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-10-09",
+    "tags": [
+      "foret",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.44957,
+        14.66279
+      ]
+    }
+  },
+  {
+    "code": "RU-2052",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "7b45538e-011d-5d4e-84fd-53ae2ac9bf0f",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-05-02",
+    "tags": [
+      "foret",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.4398,
+        14.67058
+      ]
+    }
+  },
+  {
+    "code": "RU-2053",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "a54b8e47-2dd5-55e0-838a-be05d50e8f09",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-06",
+    "tags": [
+      "foret",
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.43205,
+        14.66682
+      ]
+    }
+  },
+  {
+    "code": "RU-2054",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "3ba2ea36-eacd-550c-be2a-3917698b1b93",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-10-20",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46707,
+        14.73075
+      ]
+    }
+  },
+  {
+    "code": "RU-2055",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "d49b905a-ec0b-538c-8c2f-3d32b37fc38e",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-10-13",
+    "tags": [
+      "ombre",
+      "plaine",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.48145,
+        14.71039
+      ]
+    }
+  },
+  {
+    "code": "RU-2056",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "512562f9-7747-5300-b849-bd0757a495c3",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-10-13",
+    "tags": [
+      "colline",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.48831,
+        14.70727
+      ]
+    }
+  },
+  {
+    "code": "RU-2057",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "8aed4e0d-b334-5272-ae5e-861a140c9f81",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-06-14",
+    "tags": [
+      "colline",
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46712,
+        14.71258
+      ]
+    }
+  },
+  {
+    "code": "RU-2058",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "7a801c01-4c5c-56ba-90e0-8d919dcec77c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-09",
+    "tags": [
+      "foret",
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.4618,
+        14.73028
+      ]
+    }
+  },
+  {
+    "code": "RU-2059",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "10da1792-65b9-5117-b7a0-aa47efe0c5c0",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-01-23",
+    "tags": [
+      "humide",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.44956,
+        14.69209
+      ]
+    }
+  },
+  {
+    "code": "RU-2060",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "09afbb95-3a13-5868-9116-7b3182c639a3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-02-28",
+    "tags": [
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46137,
+        14.6806
+      ]
+    }
+  },
+  {
+    "code": "RU-2061",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "7a801c01-4c5c-56ba-90e0-8d919dcec77c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-12-24",
+    "tags": [
+      "colline",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.41456,
+        14.7053
+      ]
+    }
+  },
+  {
+    "code": "RU-2062",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "10da1792-65b9-5117-b7a0-aa47efe0c5c0",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-06-18",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.43444,
+        14.66416
+      ]
+    }
+  },
+  {
+    "code": "RU-2063",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "3ba2ea36-eacd-550c-be2a-3917698b1b93",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-12-02",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.43231,
+        14.71342
+      ]
+    }
+  },
+  {
+    "code": "RU-2064",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "d49b905a-ec0b-538c-8c2f-3d32b37fc38e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-01-10",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.48903,
+        14.71311
+      ]
+    }
+  },
+  {
+    "code": "RU-2065",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "512562f9-7747-5300-b849-bd0757a495c3",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-03-07",
+    "tags": [
+      "foret",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.45378,
+        14.7193
+      ]
+    }
+  },
+  {
+    "code": "RU-2066",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "f5e0dcaa-b9b1-5573-81df-139e4030046c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-06-13",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.44346,
+        14.69479
+      ]
+    }
+  },
+  {
+    "code": "RU-2067",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "f3d45d44-ffa0-50c8-9518-d8e0ec42038e",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2022-04-11",
+    "tags": [
+      "foret",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46359,
+        14.66608
+      ]
+    }
+  },
+  {
+    "code": "RU-2068",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "10da1792-65b9-5117-b7a0-aa47efe0c5c0",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-09-12",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.42382,
+        14.71128
+      ]
+    }
+  },
+  {
+    "code": "RU-2069",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "09afbb95-3a13-5868-9116-7b3182c639a3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-10-21",
+    "tags": [
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46705,
+        14.68438
+      ]
+    }
+  },
+  {
+    "code": "RU-2070",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "f3d45d44-ffa0-50c8-9518-d8e0ec42038e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-11-20",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.44118,
+        14.70755
+      ]
+    }
+  },
+  {
+    "code": "RU-2071",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "10da1792-65b9-5117-b7a0-aa47efe0c5c0",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-04-24",
+    "tags": [
+      "colline",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.4376,
+        14.65158
+      ]
+    }
+  },
+  {
+    "code": "RU-2072",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "f5e0dcaa-b9b1-5573-81df-139e4030046c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-04-10",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.42421,
+        14.72519
+      ]
+    }
+  },
+  {
+    "code": "RU-2073",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "7a801c01-4c5c-56ba-90e0-8d919dcec77c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-05-10",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.42995,
+        14.65016
+      ]
+    }
+  },
+  {
+    "code": "RU-2074",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "512562f9-7747-5300-b849-bd0757a495c3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-11-07",
+    "tags": [
+      "colline",
+      "humide",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46144,
+        14.73191
+      ]
+    }
+  },
+  {
+    "code": "RU-2075",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "8aed4e0d-b334-5272-ae5e-861a140c9f81",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-08-17",
+    "tags": [
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.4647,
+        14.67558
+      ]
+    }
+  },
+  {
+    "code": "RU-2076",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "d49b905a-ec0b-538c-8c2f-3d32b37fc38e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-21",
+    "tags": [
+      "humide",
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.44474,
+        14.6822
+      ]
+    }
+  },
+  {
+    "code": "RU-2077",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "a54b8e47-2dd5-55e0-838a-be05d50e8f09",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-02-21",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.45086,
+        14.72314
+      ]
+    }
+  },
+  {
+    "code": "RU-2078",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "09afbb95-3a13-5868-9116-7b3182c639a3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-11-16",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.40742,
+        14.70405
+      ]
+    }
+  },
+  {
+    "code": "RU-2079",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "7b45538e-011d-5d4e-84fd-53ae2ac9bf0f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-11-07",
+    "tags": [
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.45406,
+        14.7339
+      ]
+    }
+  },
+  {
+    "code": "RU-2080",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "10da1792-65b9-5117-b7a0-aa47efe0c5c0",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-06-06",
+    "tags": [
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.40456,
+        14.69248
+      ]
+    }
+  },
+  {
+    "code": "RU-2081",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "8aed4e0d-b334-5272-ae5e-861a140c9f81",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-27",
+    "tags": [
+      "humide",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46241,
+        14.72576
+      ]
+    }
+  },
+  {
+    "code": "RU-2082",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "f3d45d44-ffa0-50c8-9518-d8e0ec42038e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-09-24",
+    "tags": [
+      "foret",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46662,
+        14.70222
+      ]
+    }
+  },
+  {
+    "code": "RU-2083",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "a54b8e47-2dd5-55e0-838a-be05d50e8f09",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-04-24",
+    "tags": [
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.45585,
+        14.66526
+      ]
+    }
+  },
+  {
+    "code": "RU-2084",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "3ba2ea36-eacd-550c-be2a-3917698b1b93",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-15",
+    "tags": [
+      "colline",
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.4442,
+        14.72003
+      ]
+    }
+  },
+  {
+    "code": "RU-2085",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "f3d45d44-ffa0-50c8-9518-d8e0ec42038e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-27",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.4579,
+        14.64907
+      ]
+    }
+  },
+  {
+    "code": "RU-2086",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "512562f9-7747-5300-b849-bd0757a495c3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-02-04",
+    "tags": [
+      "foret",
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.4189,
+        14.66472
+      ]
+    }
+  },
+  {
+    "code": "RU-2087",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "3ba2ea36-eacd-550c-be2a-3917698b1b93",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-06-08",
+    "tags": [
+      "colline",
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.44273,
+        14.68209
+      ]
+    }
+  },
+  {
+    "code": "RU-2088",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "f3d45d44-ffa0-50c8-9518-d8e0ec42038e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-08-17",
+    "tags": [
+      "ombre",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.41754,
+        14.67018
+      ]
+    }
+  },
+  {
+    "code": "RU-2089",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "d67baa4c-96f9-50a9-b33c-51c07ef71138",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-10-12",
+    "tags": [
+      "colline",
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.48341,
+        14.71422
+      ]
+    }
+  },
+  {
+    "code": "RU-2090",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "09afbb95-3a13-5868-9116-7b3182c639a3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-11-11",
+    "tags": [
+      "colline",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.40998,
+        14.69011
+      ]
+    }
+  },
+  {
+    "code": "RU-2091",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "7a801c01-4c5c-56ba-90e0-8d919dcec77c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-04-25",
+    "tags": [
+      "ombre",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.44605,
+        14.65872
+      ]
+    }
+  },
+  {
+    "code": "RU-2092",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "512562f9-7747-5300-b849-bd0757a495c3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-01-10",
+    "tags": [
+      "humide",
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.40548,
+        14.70071
+      ]
+    }
+  },
+  {
+    "code": "RU-2093",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "09afbb95-3a13-5868-9116-7b3182c639a3",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-02-04",
+    "tags": [
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.46327,
+        14.65474
+      ]
+    }
+  },
+  {
+    "code": "RU-2094",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "7b45538e-011d-5d4e-84fd-53ae2ac9bf0f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-08",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.42569,
+        14.70297
+      ]
+    }
+  },
+  {
+    "code": "RU-2095",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "d67baa4c-96f9-50a9-b33c-51c07ef71138",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-06",
+    "tags": [
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.4071,
+        14.69146
+      ]
+    }
+  },
+  {
+    "code": "RU-2096",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "f5e0dcaa-b9b1-5573-81df-139e4030046c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-06-06",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.41751,
+        14.65888
+      ]
+    }
+  },
+  {
+    "code": "RU-2097",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "d49b905a-ec0b-538c-8c2f-3d32b37fc38e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-12-03",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.42165,
+        14.72244
+      ]
+    }
+  },
+  {
+    "code": "RU-2098",
+    "site": "Dakar-01",
+    "cooperative": "COOP-07",
+    "apiculteur_id": "512562f9-7747-5300-b849-bd0757a495c3",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2022-10-23",
+    "tags": [
+      "foret",
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.42871,
+        14.66679
+      ]
+    }
+  },
+  {
+    "code": "RU-2099",
+    "site": "Dakar-01",
+    "cooperative": "COOP-05",
+    "apiculteur_id": "3ba2ea36-eacd-550c-be2a-3917698b1b93",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-27",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.41092,
+        14.70708
+      ]
+    }
+  },
+  {
+    "code": "RU-2100",
+    "site": "Dakar-01",
+    "cooperative": "COOP-06",
+    "apiculteur_id": "d49b905a-ec0b-538c-8c2f-3d32b37fc38e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-09-28",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -17.41894,
+        14.71204
+      ]
+    }
+  },
+  {
+    "code": "RU-2101",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "3e95b593-a043-5898-a3d1-953348f65db9",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-22",
+    "tags": [
+      "plaine",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.24346,
+        12.54873
+      ]
+    }
+  },
+  {
+    "code": "RU-2102",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "4cff3d89-c5b8-53ce-8b6a-2da2d42a8f4a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-07-08",
+    "tags": [
+      "ombre",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.29484,
+        12.57297
+      ]
+    }
+  },
+  {
+    "code": "RU-2103",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "2ead26e1-8325-5fa3-a02f-15ca509da27b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-07",
+    "tags": [
+      "humide",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.26263,
+        12.54903
+      ]
+    }
+  },
+  {
+    "code": "RU-2104",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "0f779acc-c468-55c4-8010-1960c8c55421",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-04-27",
+    "tags": [
+      "humide",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.2574,
+        12.59136
+      ]
+    }
+  },
+  {
+    "code": "RU-2105",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "cc974ae7-a613-519d-acb1-696287032ef1",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2022-01-17",
+    "tags": [
+      "foret",
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.2632,
+        12.56378
+      ]
+    }
+  },
+  {
+    "code": "RU-2106",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "36ef5af8-aac9-551f-bee8-83e924efe90c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-03-17",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.23386,
+        12.58605
+      ]
+    }
+  },
+  {
+    "code": "RU-2107",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "a8bdf52a-9d06-590b-8c53-8a2a21a4df13",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-21",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.23208,
+        12.58592
+      ]
+    }
+  },
+  {
+    "code": "RU-2108",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "b4521a8c-6c91-500f-b4e3-e32203c80811",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-02-11",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.309,
+        12.55652
+      ]
+    }
+  },
+  {
+    "code": "RU-2109",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "c16a4592-128b-577c-8480-7e25032d09cb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-12-21",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.22853,
+        12.59444
+      ]
+    }
+  },
+  {
+    "code": "RU-2110",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "a8bdf52a-9d06-590b-8c53-8a2a21a4df13",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-11-16",
+    "tags": [
+      "proche-eau",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.30206,
+        12.6079
+      ]
+    }
+  },
+  {
+    "code": "RU-2111",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "54ed90d8-7e05-52ec-97c5-67a0d4e2e3de",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-21",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.29397,
+        12.55063
+      ]
+    }
+  },
+  {
+    "code": "RU-2112",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "36ef5af8-aac9-551f-bee8-83e924efe90c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-08-02",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.28391,
+        12.57753
+      ]
+    }
+  },
+  {
+    "code": "RU-2113",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "d0b4d261-8550-55e3-942d-536ad53dc194",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-04-09",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.2859,
+        12.57563
+      ]
+    }
+  },
+  {
+    "code": "RU-2114",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "4cff3d89-c5b8-53ce-8b6a-2da2d42a8f4a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-02-07",
+    "tags": [
+      "colline",
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.26464,
+        12.54888
+      ]
+    }
+  },
+  {
+    "code": "RU-2115",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "c16a4592-128b-577c-8480-7e25032d09cb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-12-16",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.23084,
+        12.57539
+      ]
+    }
+  },
+  {
+    "code": "RU-2116",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "0f779acc-c468-55c4-8010-1960c8c55421",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-04-21",
+    "tags": [
+      "ombre",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.27764,
+        12.57042
+      ]
+    }
+  },
+  {
+    "code": "RU-2117",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "b4521a8c-6c91-500f-b4e3-e32203c80811",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-02-11",
+    "tags": [
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.28804,
+        12.59943
+      ]
+    }
+  },
+  {
+    "code": "RU-2118",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "c16a4592-128b-577c-8480-7e25032d09cb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-06-01",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.24228,
+        12.58727
+      ]
+    }
+  },
+  {
+    "code": "RU-2119",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "a8bdf52a-9d06-590b-8c53-8a2a21a4df13",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-18",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.25504,
+        12.60249
+      ]
+    }
+  },
+  {
+    "code": "RU-2120",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "54ed90d8-7e05-52ec-97c5-67a0d4e2e3de",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-10-01",
+    "tags": [
+      "foret",
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.25516,
+        12.54184
+      ]
+    }
+  },
+  {
+    "code": "RU-2121",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "2ead26e1-8325-5fa3-a02f-15ca509da27b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-12-04",
+    "tags": [
+      "humide",
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.28915,
+        12.55837
+      ]
+    }
+  },
+  {
+    "code": "RU-2122",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "d0b4d261-8550-55e3-942d-536ad53dc194",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-09-15",
+    "tags": [
+      "colline",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.28334,
+        12.53828
+      ]
+    }
+  },
+  {
+    "code": "RU-2123",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "4cff3d89-c5b8-53ce-8b6a-2da2d42a8f4a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-17",
+    "tags": [
+      "foret",
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.24525,
+        12.58181
+      ]
+    }
+  },
+  {
+    "code": "RU-2124",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "2560fa02-63a9-551a-8878-ff185456a7e1",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-02-21",
+    "tags": [
+      "humide",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.25855,
+        12.59357
+      ]
+    }
+  },
+  {
+    "code": "RU-2125",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "d0b4d261-8550-55e3-942d-536ad53dc194",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-27",
+    "tags": [
+      "humide",
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.28567,
+        12.56316
+      ]
+    }
+  },
+  {
+    "code": "RU-2126",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "cc974ae7-a613-519d-acb1-696287032ef1",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-01-10",
+    "tags": [
+      "plaine",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.29803,
+        12.60227
+      ]
+    }
+  },
+  {
+    "code": "RU-2127",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "36ef5af8-aac9-551f-bee8-83e924efe90c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-12-08",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.27409,
+        12.58243
+      ]
+    }
+  },
+  {
+    "code": "RU-2128",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "0f779acc-c468-55c4-8010-1960c8c55421",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-15",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.24053,
+        12.56568
+      ]
+    }
+  },
+  {
+    "code": "RU-2129",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "b4521a8c-6c91-500f-b4e3-e32203c80811",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-05-13",
+    "tags": [
+      "colline",
+      "foret",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.23783,
+        12.56327
+      ]
+    }
+  },
+  {
+    "code": "RU-2130",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "2560fa02-63a9-551a-8878-ff185456a7e1",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2022-03-27",
+    "tags": [
+      "colline",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.23915,
+        12.58508
+      ]
+    }
+  },
+  {
+    "code": "RU-2131",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "d0b4d261-8550-55e3-942d-536ad53dc194",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-07-24",
+    "tags": [
+      "colline",
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.2944,
+        12.60003
+      ]
+    }
+  },
+  {
+    "code": "RU-2132",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "cc974ae7-a613-519d-acb1-696287032ef1",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-06",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.30225,
+        12.57522
+      ]
+    }
+  },
+  {
+    "code": "RU-2133",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "2560fa02-63a9-551a-8878-ff185456a7e1",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-06-08",
+    "tags": [
+      "colline",
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.30443,
+        12.57299
+      ]
+    }
+  },
+  {
+    "code": "RU-2134",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "d0b4d261-8550-55e3-942d-536ad53dc194",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-01-06",
+    "tags": [
+      "humide",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.26933,
+        12.57637
+      ]
+    }
+  },
+  {
+    "code": "RU-2135",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "cc974ae7-a613-519d-acb1-696287032ef1",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-03-20",
+    "tags": [
+      "foret",
+      "humide",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.27515,
+        12.58021
+      ]
+    }
+  },
+  {
+    "code": "RU-2136",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "c16a4592-128b-577c-8480-7e25032d09cb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-05-28",
+    "tags": [
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.31566,
+        12.57537
+      ]
+    }
+  },
+  {
+    "code": "RU-2137",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "a8bdf52a-9d06-590b-8c53-8a2a21a4df13",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-05-07",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.26303,
+        12.53909
+      ]
+    }
+  },
+  {
+    "code": "RU-2138",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "b4521a8c-6c91-500f-b4e3-e32203c80811",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-03-03",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.27489,
+        12.56563
+      ]
+    }
+  },
+  {
+    "code": "RU-2139",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "36ef5af8-aac9-551f-bee8-83e924efe90c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-11-26",
+    "tags": [
+      "ombre",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.26102,
+        12.6202
+      ]
+    }
+  },
+  {
+    "code": "RU-2140",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "3e95b593-a043-5898-a3d1-953348f65db9",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-10-02",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.2461,
+        12.55248
+      ]
+    }
+  },
+  {
+    "code": "RU-2141",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "b4521a8c-6c91-500f-b4e3-e32203c80811",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-19",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.2568,
+        12.59325
+      ]
+    }
+  },
+  {
+    "code": "RU-2142",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "2ead26e1-8325-5fa3-a02f-15ca509da27b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-10-09",
+    "tags": [
+      "ombre",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.24338,
+        12.59641
+      ]
+    }
+  },
+  {
+    "code": "RU-2143",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "0f779acc-c468-55c4-8010-1960c8c55421",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-03-20",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.24047,
+        12.55724
+      ]
+    }
+  },
+  {
+    "code": "RU-2144",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "b4521a8c-6c91-500f-b4e3-e32203c80811",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-10-17",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.25462,
+        12.60776
+      ]
+    }
+  },
+  {
+    "code": "RU-2145",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "2ead26e1-8325-5fa3-a02f-15ca509da27b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-03-14",
+    "tags": [
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.27468,
+        12.56669
+      ]
+    }
+  },
+  {
+    "code": "RU-2146",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "3e95b593-a043-5898-a3d1-953348f65db9",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-12",
+    "tags": [
+      "colline",
+      "foret",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.27239,
+        12.62253
+      ]
+    }
+  },
+  {
+    "code": "RU-2147",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "4cff3d89-c5b8-53ce-8b6a-2da2d42a8f4a",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-06-24",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.30769,
+        12.56192
+      ]
+    }
+  },
+  {
+    "code": "RU-2148",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-10",
+    "apiculteur_id": "36ef5af8-aac9-551f-bee8-83e924efe90c",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-09-04",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.27361,
+        12.61029
+      ]
+    }
+  },
+  {
+    "code": "RU-2149",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-08",
+    "apiculteur_id": "a8bdf52a-9d06-590b-8c53-8a2a21a4df13",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-25",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.26843,
+        12.60044
+      ]
+    }
+  },
+  {
+    "code": "RU-2150",
+    "site": "Ziguinchor-01",
+    "cooperative": "COOP-09",
+    "apiculteur_id": "4cff3d89-c5b8-53ce-8b6a-2da2d42a8f4a",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-02-01",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -16.24287,
+        12.56164
+      ]
+    }
+  },
+  {
+    "code": "RU-2151",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "04eece49-3fb6-53a6-9d02-d6ebe5a946bf",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-05-13",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.02399,
+        5.33527
+      ]
+    }
+  },
+  {
+    "code": "RU-2152",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "ee6fb3f9-7437-5c3e-9ced-5dc8964f5b6b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-10-21",
+    "tags": [
+      "colline",
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.02884,
+        5.36138
+      ]
+    }
+  },
+  {
+    "code": "RU-2153",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "5a6da1b4-bcf0-54b5-8f0f-3e21814efc4b",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2022-11-27",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.04195,
+        5.37965
+      ]
+    }
+  },
+  {
+    "code": "RU-2154",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "26b643ea-95f2-5057-8b36-1f9360c0421f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-10-11",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.04578,
+        5.32466
+      ]
+    }
+  },
+  {
+    "code": "RU-2155",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "ee6fb3f9-7437-5c3e-9ced-5dc8964f5b6b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-11-13",
+    "tags": [
+      "plaine",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.00263,
+        5.38611
+      ]
+    }
+  },
+  {
+    "code": "RU-2156",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "e3afd800-2cd3-5712-a198-1865aec3b985",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-05-15",
+    "tags": [
+      "colline",
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.0592,
+        5.37224
+      ]
+    }
+  },
+  {
+    "code": "RU-2157",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "26b643ea-95f2-5057-8b36-1f9360c0421f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-06-17",
+    "tags": [
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.0228,
+        5.37586
+      ]
+    }
+  },
+  {
+    "code": "RU-2158",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "a8050f9d-ecda-51ab-963a-a81ba3a0d39a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-02-17",
+    "tags": [
+      "foret",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.00354,
+        5.38555
+      ]
+    }
+  },
+  {
+    "code": "RU-2159",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "5a6da1b4-bcf0-54b5-8f0f-3e21814efc4b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-08-26",
+    "tags": [
+      "colline",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.0243,
+        5.35636
+      ]
+    }
+  },
+  {
+    "code": "RU-2160",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "eb8b4fc1-1022-5043-8a1a-93733ae6bcd6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-09-22",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.0279,
+        5.38356
+      ]
+    }
+  },
+  {
+    "code": "RU-2161",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "ee6fb3f9-7437-5c3e-9ced-5dc8964f5b6b",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-05-08",
+    "tags": [
+      "colline",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.01911,
+        5.38649
+      ]
+    }
+  },
+  {
+    "code": "RU-2162",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "de07a57e-660f-51b4-a53c-1c3af6d6d6ab",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-11-13",
+    "tags": [
+      "colline",
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.04878,
+        5.36062
+      ]
+    }
+  },
+  {
+    "code": "RU-2163",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "04eece49-3fb6-53a6-9d02-d6ebe5a946bf",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-27",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.99535,
+        5.31997
+      ]
+    }
+  },
+  {
+    "code": "RU-2164",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "f29719a0-2a1c-54b1-97f3-b43ac3aca8cb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-11-11",
+    "tags": [
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.04122,
+        5.32042
+      ]
+    }
+  },
+  {
+    "code": "RU-2165",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "e3afd800-2cd3-5712-a198-1865aec3b985",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-02-17",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.00314,
+        5.39119
+      ]
+    }
+  },
+  {
+    "code": "RU-2166",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "eb8b4fc1-1022-5043-8a1a-93733ae6bcd6",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-08-05",
+    "tags": [
+      "foret",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.04556,
+        5.38507
+      ]
+    }
+  },
+  {
+    "code": "RU-2167",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "430da0c4-e87e-5510-b754-47317cfed8e8",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-27",
+    "tags": [
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.00821,
+        5.37152
+      ]
+    }
+  },
+  {
+    "code": "RU-2168",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "5a6da1b4-bcf0-54b5-8f0f-3e21814efc4b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-11-15",
+    "tags": [
+      "ombre",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.00387,
+        5.34841
+      ]
+    }
+  },
+  {
+    "code": "RU-2169",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "eb8b4fc1-1022-5043-8a1a-93733ae6bcd6",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-10-19",
+    "tags": [
+      "ombre",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.05137,
+        5.34668
+      ]
+    }
+  },
+  {
+    "code": "RU-2170",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "a8050f9d-ecda-51ab-963a-a81ba3a0d39a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-06-14",
+    "tags": [
+      "colline",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.05371,
+        5.34115
+      ]
+    }
+  },
+  {
+    "code": "RU-2171",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "de07a57e-660f-51b4-a53c-1c3af6d6d6ab",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-18",
+    "tags": [
+      "ombre",
+      "plaine",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.01791,
+        5.32307
+      ]
+    }
+  },
+  {
+    "code": "RU-2172",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "04eece49-3fb6-53a6-9d02-d6ebe5a946bf",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-03",
+    "tags": [
+      "foret",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.01068,
+        5.34258
+      ]
+    }
+  },
+  {
+    "code": "RU-2173",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "ee6fb3f9-7437-5c3e-9ced-5dc8964f5b6b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-04-05",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.99035,
+        5.33639
+      ]
+    }
+  },
+  {
+    "code": "RU-2174",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "de07a57e-660f-51b4-a53c-1c3af6d6d6ab",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-04-25",
+    "tags": [
+      "plaine",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.0519,
+        5.36189
+      ]
+    }
+  },
+  {
+    "code": "RU-2175",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "eb8b4fc1-1022-5043-8a1a-93733ae6bcd6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-09-26",
+    "tags": [
+      "foret",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.02785,
+        5.34846
+      ]
+    }
+  },
+  {
+    "code": "RU-2176",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "f29719a0-2a1c-54b1-97f3-b43ac3aca8cb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-10-06",
+    "tags": [
+      "humide",
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.9934,
+        5.36621
+      ]
+    }
+  },
+  {
+    "code": "RU-2177",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "e3afd800-2cd3-5712-a198-1865aec3b985",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-12-09",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.99103,
+        5.34147
+      ]
+    }
+  },
+  {
+    "code": "RU-2178",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "ea70f6c5-76fd-5159-9715-d00cf268409d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-07",
+    "tags": [
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.98917,
+        5.37832
+      ]
+    }
+  },
+  {
+    "code": "RU-2179",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "a8050f9d-ecda-51ab-963a-a81ba3a0d39a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-15",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.011,
+        5.31145
+      ]
+    }
+  },
+  {
+    "code": "RU-2180",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "e3afd800-2cd3-5712-a198-1865aec3b985",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-16",
+    "tags": [
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.00914,
+        5.36837
+      ]
+    }
+  },
+  {
+    "code": "RU-2181",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "04eece49-3fb6-53a6-9d02-d6ebe5a946bf",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-04-27",
+    "tags": [
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.03784,
+        5.35606
+      ]
+    }
+  },
+  {
+    "code": "RU-2182",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "a8050f9d-ecda-51ab-963a-a81ba3a0d39a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-27",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.0437,
+        5.34703
+      ]
+    }
+  },
+  {
+    "code": "RU-2183",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "de07a57e-660f-51b4-a53c-1c3af6d6d6ab",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-11-10",
+    "tags": [
+      "plaine",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.99812,
+        5.36445
+      ]
+    }
+  },
+  {
+    "code": "RU-2184",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "26b643ea-95f2-5057-8b36-1f9360c0421f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-13",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.98466,
+        5.32695
+      ]
+    }
+  },
+  {
+    "code": "RU-2185",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "430da0c4-e87e-5510-b754-47317cfed8e8",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-11-05",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.0119,
+        5.35929
+      ]
+    }
+  },
+  {
+    "code": "RU-2186",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "a8e2bba7-6288-5ece-bfb4-8735b5a4be08",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-10-11",
+    "tags": [
+      "plaine",
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.02551,
+        5.33867
+      ]
+    }
+  },
+  {
+    "code": "RU-2187",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "eb8b4fc1-1022-5043-8a1a-93733ae6bcd6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-12-12",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.98703,
+        5.36283
+      ]
+    }
+  },
+  {
+    "code": "RU-2188",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "a8050f9d-ecda-51ab-963a-a81ba3a0d39a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-06-12",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.05325,
+        5.37473
+      ]
+    }
+  },
+  {
+    "code": "RU-2189",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "5a6da1b4-bcf0-54b5-8f0f-3e21814efc4b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-27",
+    "tags": [
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.99879,
+        5.35235
+      ]
+    }
+  },
+  {
+    "code": "RU-2190",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "ea70f6c5-76fd-5159-9715-d00cf268409d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-05-17",
+    "tags": [
+      "colline",
+      "humide",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.06218,
+        5.3638
+      ]
+    }
+  },
+  {
+    "code": "RU-2191",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "ee6fb3f9-7437-5c3e-9ced-5dc8964f5b6b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-10-26",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.99893,
+        5.38818
+      ]
+    }
+  },
+  {
+    "code": "RU-2192",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "de07a57e-660f-51b4-a53c-1c3af6d6d6ab",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-04-01",
+    "tags": [
+      "colline",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.0035,
+        5.3804
+      ]
+    }
+  },
+  {
+    "code": "RU-2193",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "ea70f6c5-76fd-5159-9715-d00cf268409d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-06-08",
+    "tags": [
+      "foret",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.03134,
+        5.33978
+      ]
+    }
+  },
+  {
+    "code": "RU-2194",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "a8050f9d-ecda-51ab-963a-a81ba3a0d39a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-02-20",
+    "tags": [
+      "foret",
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.02839,
+        5.38926
+      ]
+    }
+  },
+  {
+    "code": "RU-2195",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "de07a57e-660f-51b4-a53c-1c3af6d6d6ab",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-02-15",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.02321,
+        5.31425
+      ]
+    }
+  },
+  {
+    "code": "RU-2196",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "ea70f6c5-76fd-5159-9715-d00cf268409d",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-04-01",
+    "tags": [
+      "proche-eau",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.98794,
+        5.3706
+      ]
+    }
+  },
+  {
+    "code": "RU-2197",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "f29719a0-2a1c-54b1-97f3-b43ac3aca8cb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-09-25",
+    "tags": [
+      "colline",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.00542,
+        5.34106
+      ]
+    }
+  },
+  {
+    "code": "RU-2198",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-13",
+    "apiculteur_id": "de07a57e-660f-51b4-a53c-1c3af6d6d6ab",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-02-05",
+    "tags": [
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -3.99069,
+        5.37526
+      ]
+    }
+  },
+  {
+    "code": "RU-2199",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-11",
+    "apiculteur_id": "ea70f6c5-76fd-5159-9715-d00cf268409d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-12-24",
+    "tags": [
+      "colline",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.05982,
+        5.35676
+      ]
+    }
+  },
+  {
+    "code": "RU-2200",
+    "site": "Abidjan-02",
+    "cooperative": "COOP-12",
+    "apiculteur_id": "ee6fb3f9-7437-5c3e-9ced-5dc8964f5b6b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-08-08",
+    "tags": [
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.04904,
+        5.33659
+      ]
+    }
+  },
+  {
+    "code": "RU-2201",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "4dc0e0aa-2a30-5f33-bc4c-4b281b78263f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-04-14",
+    "tags": [
+      "colline",
+      "humide",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.03412,
+        7.71321
+      ]
+    }
+  },
+  {
+    "code": "RU-2202",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "97d8347c-0589-548f-a770-0b270e98a9dc",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-07-03",
+    "tags": [
+      "humide",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.01023,
+        7.6958
+      ]
+    }
+  },
+  {
+    "code": "RU-2203",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "9c3b201a-58c9-5ae0-b698-1009a9c9cf5b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-07-21",
+    "tags": [
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.0038,
+        7.68739
+      ]
+    }
+  },
+  {
+    "code": "RU-2204",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "4dc0e0aa-2a30-5f33-bc4c-4b281b78263f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-06-18",
+    "tags": [
+      "foret",
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02179,
+        7.661
+      ]
+    }
+  },
+  {
+    "code": "RU-2205",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "96ec25f7-63ca-565b-9e99-58ebd2867e92",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-10-24",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02478,
+        7.65056
+      ]
+    }
+  },
+  {
+    "code": "RU-2206",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "de7249e9-38f2-5810-90ce-36decf9a742d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-06-16",
+    "tags": [
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05503,
+        7.67129
+      ]
+    }
+  },
+  {
+    "code": "RU-2207",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "df85fc15-138d-5bd0-91c9-6b06e4c78e5a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-05-09",
+    "tags": [
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.03778,
+        7.696
+      ]
+    }
+  },
+  {
+    "code": "RU-2208",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "97d8347c-0589-548f-a770-0b270e98a9dc",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-12-14",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.0621,
+        7.68915
+      ]
+    }
+  },
+  {
+    "code": "RU-2209",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "9c3b201a-58c9-5ae0-b698-1009a9c9cf5b",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-12-13",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.01458,
+        7.72945
+      ]
+    }
+  },
+  {
+    "code": "RU-2210",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "df85fc15-138d-5bd0-91c9-6b06e4c78e5a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-12-15",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05865,
+        7.68116
+      ]
+    }
+  },
+  {
+    "code": "RU-2211",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "96ec25f7-63ca-565b-9e99-58ebd2867e92",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-08-10",
+    "tags": [
+      "plaine",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.07521,
+        7.6921
+      ]
+    }
+  },
+  {
+    "code": "RU-2212",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "b026db87-8682-5364-a359-66954169b7a1",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-04",
+    "tags": [
+      "humide",
+      "ombre",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.01663,
+        7.66522
+      ]
+    }
+  },
+  {
+    "code": "RU-2213",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "4dc0e0aa-2a30-5f33-bc4c-4b281b78263f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-09-06",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.01505,
+        7.66158
+      ]
+    }
+  },
+  {
+    "code": "RU-2214",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "02f5be3f-9c9d-5583-84d9-51de0c1572ec",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-06-07",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.04261,
+        7.66822
+      ]
+    }
+  },
+  {
+    "code": "RU-2215",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "b026db87-8682-5364-a359-66954169b7a1",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-12-25",
+    "tags": [
+      "foret",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05928,
+        7.68928
+      ]
+    }
+  },
+  {
+    "code": "RU-2216",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "bc0ffaaf-bfd3-5c15-877a-2cee31e55a5f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-07-25",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05753,
+        7.65455
+      ]
+    }
+  },
+  {
+    "code": "RU-2217",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "d2ef7a2f-c30b-506f-9674-cd479e4160ad",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-06-21",
+    "tags": [
+      "plaine",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.99935,
+        7.66355
+      ]
+    }
+  },
+  {
+    "code": "RU-2218",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "72a67c7c-1bf3-582d-9f2d-2e75b45b4fbe",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-02",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.03559,
+        7.70398
+      ]
+    }
+  },
+  {
+    "code": "RU-2219",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "df85fc15-138d-5bd0-91c9-6b06e4c78e5a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-08-20",
+    "tags": [
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02539,
+        7.68004
+      ]
+    }
+  },
+  {
+    "code": "RU-2220",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "d2ef7a2f-c30b-506f-9674-cd479e4160ad",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-02-13",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05723,
+        7.70336
+      ]
+    }
+  },
+  {
+    "code": "RU-2221",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "b026db87-8682-5364-a359-66954169b7a1",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-11-09",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05854,
+        7.68157
+      ]
+    }
+  },
+  {
+    "code": "RU-2222",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "df85fc15-138d-5bd0-91c9-6b06e4c78e5a",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-05-20",
+    "tags": [
+      "humide",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.99255,
+        7.67366
+      ]
+    }
+  },
+  {
+    "code": "RU-2223",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "97d8347c-0589-548f-a770-0b270e98a9dc",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-08-04",
+    "tags": [
+      "colline",
+      "foret",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.03245,
+        7.66529
+      ]
+    }
+  },
+  {
+    "code": "RU-2224",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "9c3b201a-58c9-5ae0-b698-1009a9c9cf5b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-07",
+    "tags": [
+      "foret",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.00821,
+        7.72429
+      ]
+    }
+  },
+  {
+    "code": "RU-2225",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "4dc0e0aa-2a30-5f33-bc4c-4b281b78263f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-02",
+    "tags": [
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02675,
+        7.69437
+      ]
+    }
+  },
+  {
+    "code": "RU-2226",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "96ec25f7-63ca-565b-9e99-58ebd2867e92",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-12-20",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05942,
+        7.70534
+      ]
+    }
+  },
+  {
+    "code": "RU-2227",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "72a67c7c-1bf3-582d-9f2d-2e75b45b4fbe",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-12-08",
+    "tags": [
+      "colline",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.06071,
+        7.68456
+      ]
+    }
+  },
+  {
+    "code": "RU-2228",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "df85fc15-138d-5bd0-91c9-6b06e4c78e5a",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-07-06",
+    "tags": [
+      "plaine",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02807,
+        7.66744
+      ]
+    }
+  },
+  {
+    "code": "RU-2229",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "97d8347c-0589-548f-a770-0b270e98a9dc",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-08-18",
+    "tags": [
+      "foret",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.04762,
+        7.6822
+      ]
+    }
+  },
+  {
+    "code": "RU-2230",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "de7249e9-38f2-5810-90ce-36decf9a742d",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-12-11",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.06507,
+        7.67284
+      ]
+    }
+  },
+  {
+    "code": "RU-2231",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "bc0ffaaf-bfd3-5c15-877a-2cee31e55a5f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-06-03",
+    "tags": [
+      "humide",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.04122,
+        7.67549
+      ]
+    }
+  },
+  {
+    "code": "RU-2232",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "96ec25f7-63ca-565b-9e99-58ebd2867e92",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-08-05",
+    "tags": [
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02686,
+        7.69889
+      ]
+    }
+  },
+  {
+    "code": "RU-2233",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "9c3b201a-58c9-5ae0-b698-1009a9c9cf5b",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-02-25",
+    "tags": [
+      "colline",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.01475,
+        7.72992
+      ]
+    }
+  },
+  {
+    "code": "RU-2234",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "bc0ffaaf-bfd3-5c15-877a-2cee31e55a5f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-06-27",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.03317,
+        7.73292
+      ]
+    }
+  },
+  {
+    "code": "RU-2235",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "96ec25f7-63ca-565b-9e99-58ebd2867e92",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-06-02",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05992,
+        7.69958
+      ]
+    }
+  },
+  {
+    "code": "RU-2236",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "72a67c7c-1bf3-582d-9f2d-2e75b45b4fbe",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-05-17",
+    "tags": [
+      "colline",
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.98899,
+        7.68527
+      ]
+    }
+  },
+  {
+    "code": "RU-2237",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "bc0ffaaf-bfd3-5c15-877a-2cee31e55a5f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-04-05",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.9923,
+        7.69301
+      ]
+    }
+  },
+  {
+    "code": "RU-2238",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "02f5be3f-9c9d-5583-84d9-51de0c1572ec",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-02-05",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.03785,
+        7.69781
+      ]
+    }
+  },
+  {
+    "code": "RU-2239",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "72a67c7c-1bf3-582d-9f2d-2e75b45b4fbe",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-12-09",
+    "tags": [
+      "humide",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.00844,
+        7.72358
+      ]
+    }
+  },
+  {
+    "code": "RU-2240",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "bc0ffaaf-bfd3-5c15-877a-2cee31e55a5f",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-02-09",
+    "tags": [
+      "humide",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -4.98989,
+        7.70794
+      ]
+    }
+  },
+  {
+    "code": "RU-2241",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "97d8347c-0589-548f-a770-0b270e98a9dc",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-03-03",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.01914,
+        7.662
+      ]
+    }
+  },
+  {
+    "code": "RU-2242",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "72a67c7c-1bf3-582d-9f2d-2e75b45b4fbe",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-01-21",
+    "tags": [
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.05819,
+        7.7151
+      ]
+    }
+  },
+  {
+    "code": "RU-2243",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "5d3d38e7-e5dd-576d-b43e-f60084482274",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-11-24",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.06653,
+        7.67894
+      ]
+    }
+  },
+  {
+    "code": "RU-2244",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "d2ef7a2f-c30b-506f-9674-cd479e4160ad",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-07-12",
+    "tags": [
+      "foret",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.04496,
+        7.70703
+      ]
+    }
+  },
+  {
+    "code": "RU-2245",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "b026db87-8682-5364-a359-66954169b7a1",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-12-23",
+    "tags": [
+      "colline",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.03689,
+        7.67839
+      ]
+    }
+  },
+  {
+    "code": "RU-2246",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "5d3d38e7-e5dd-576d-b43e-f60084482274",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-04-21",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02491,
+        7.67013
+      ]
+    }
+  },
+  {
+    "code": "RU-2247",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "96ec25f7-63ca-565b-9e99-58ebd2867e92",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-03-18",
+    "tags": [
+      "colline",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.01583,
+        7.68888
+      ]
+    }
+  },
+  {
+    "code": "RU-2248",
+    "site": "Bouake-01",
+    "cooperative": "COOP-16",
+    "apiculteur_id": "9c3b201a-58c9-5ae0-b698-1009a9c9cf5b",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2022-05-10",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.00839,
+        7.72873
+      ]
+    }
+  },
+  {
+    "code": "RU-2249",
+    "site": "Bouake-01",
+    "cooperative": "COOP-14",
+    "apiculteur_id": "4dc0e0aa-2a30-5f33-bc4c-4b281b78263f",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-12-16",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02917,
+        7.73216
+      ]
+    }
+  },
+  {
+    "code": "RU-2250",
+    "site": "Bouake-01",
+    "cooperative": "COOP-15",
+    "apiculteur_id": "96ec25f7-63ca-565b-9e99-58ebd2867e92",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-12-25",
+    "tags": [
+      "foret",
+      "ombre",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        -5.02867,
+        7.68482
+      ]
+    }
+  },
+  {
+    "code": "RU-2251",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "07ea5a2b-98de-55ce-8c1f-a5ccaf4838ca",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-06-05",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.6813,
+        4.08705
+      ]
+    }
+  },
+  {
+    "code": "RU-2252",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7cfd18e7-ef31-593b-b3e5-c6be06548404",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-12-05",
+    "tags": [
+      "colline",
+      "foret",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.70714,
+        4.0111
+      ]
+    }
+  },
+  {
+    "code": "RU-2253",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "07c59567-74a0-570d-bb0a-2b37df352aab",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-02-28",
+    "tags": [
+      "humide",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.69366,
+        4.0633
+      ]
+    }
+  },
+  {
+    "code": "RU-2254",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "07ea5a2b-98de-55ce-8c1f-a5ccaf4838ca",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-05-10",
+    "tags": [
+      "foret",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.68183,
+        4.01259
+      ]
+    }
+  },
+  {
+    "code": "RU-2255",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7cfd18e7-ef31-593b-b3e5-c6be06548404",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-04-09",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.67438,
+        4.02484
+      ]
+    }
+  },
+  {
+    "code": "RU-2256",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "8668e060-9052-52b4-9f3b-695fc32e9ab8",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-05-20",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.71816,
+        4.03916
+      ]
+    }
+  },
+  {
+    "code": "RU-2257",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "07ea5a2b-98de-55ce-8c1f-a5ccaf4838ca",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-09-09",
+    "tags": [
+      "colline",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.66535,
+        4.05237
+      ]
+    }
+  },
+  {
+    "code": "RU-2258",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7909360b-211e-51e3-a7a1-ba55ea3a7731",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-09-01",
+    "tags": [
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.72397,
+        4.05468
+      ]
+    }
+  },
+  {
+    "code": "RU-2259",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "93b927c5-0565-58b2-8241-320a3917b7e2",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-06-05",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.74163,
+        4.05848
+      ]
+    }
+  },
+  {
+    "code": "RU-2260",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "7046cfee-1694-59eb-8eb8-2455d27f2d5e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-04-10",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.6938,
+        4.07153
+      ]
+    }
+  },
+  {
+    "code": "RU-2261",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "badd76d3-34a4-5c17-a7cd-3b2cfc3dc9bd",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-27",
+    "tags": [
+      "colline",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.72264,
+        4.06627
+      ]
+    }
+  },
+  {
+    "code": "RU-2262",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "07c59567-74a0-570d-bb0a-2b37df352aab",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-01-04",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.68389,
+        4.06448
+      ]
+    }
+  },
+  {
+    "code": "RU-2263",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "bad8e8b4-3a33-56ef-addb-33638a4e4647",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-25",
+    "tags": [
+      "colline",
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.6686,
+        4.06189
+      ]
+    }
+  },
+  {
+    "code": "RU-2264",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "5e207272-9d61-57a4-a988-2f9595212cea",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-08-05",
+    "tags": [
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.66251,
+        4.05068
+      ]
+    }
+  },
+  {
+    "code": "RU-2265",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "8668e060-9052-52b4-9f3b-695fc32e9ab8",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-05-19",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.69398,
+        4.0675
+      ]
+    }
+  },
+  {
+    "code": "RU-2266",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "bad8e8b4-3a33-56ef-addb-33638a4e4647",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-02-07",
+    "tags": [
+      "colline",
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.67489,
+        4.03852
+      ]
+    }
+  },
+  {
+    "code": "RU-2267",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7909360b-211e-51e3-a7a1-ba55ea3a7731",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-11-18",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.72036,
+        4.07992
+      ]
+    }
+  },
+  {
+    "code": "RU-2268",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "3bef8712-c95b-52ae-801e-5de8f499ef43",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-07-28",
+    "tags": [
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.68585,
+        4.0757
+      ]
+    }
+  },
+  {
+    "code": "RU-2269",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "ab450f60-6ce1-5cb5-92b3-bbbfece18d9e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-11-22",
+    "tags": [
+      "humide",
+      "plaine",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.6981,
+        4.06882
+      ]
+    }
+  },
+  {
+    "code": "RU-2270",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7cfd18e7-ef31-593b-b3e5-c6be06548404",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-03-04",
+    "tags": [
+      "colline",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.68698,
+        4.04433
+      ]
+    }
+  },
+  {
+    "code": "RU-2271",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "8668e060-9052-52b4-9f3b-695fc32e9ab8",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-06-22",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.73089,
+        4.04935
+      ]
+    }
+  },
+  {
+    "code": "RU-2272",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "bad8e8b4-3a33-56ef-addb-33638a4e4647",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-05-12",
+    "tags": [
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.70038,
+        4.04192
+      ]
+    }
+  },
+  {
+    "code": "RU-2273",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7cfd18e7-ef31-593b-b3e5-c6be06548404",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-08-15",
+    "tags": [
+      "foret",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.71394,
+        4.03938
+      ]
+    }
+  },
+  {
+    "code": "RU-2274",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "93b927c5-0565-58b2-8241-320a3917b7e2",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-04",
+    "tags": [
+      "foret",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.72355,
+        4.05254
+      ]
+    }
+  },
+  {
+    "code": "RU-2275",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "07ea5a2b-98de-55ce-8c1f-a5ccaf4838ca",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-12-02",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.69693,
+        4.00626
+      ]
+    }
+  },
+  {
+    "code": "RU-2276",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "5e207272-9d61-57a4-a988-2f9595212cea",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-07-21",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.71338,
+        4.03743
+      ]
+    }
+  },
+  {
+    "code": "RU-2277",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "8668e060-9052-52b4-9f3b-695fc32e9ab8",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-03-22",
+    "tags": [
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.70215,
+        4.07764
+      ]
+    }
+  },
+  {
+    "code": "RU-2278",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "ab450f60-6ce1-5cb5-92b3-bbbfece18d9e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-04-02",
+    "tags": [
+      "ombre",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.67875,
+        4.01789
+      ]
+    }
+  },
+  {
+    "code": "RU-2279",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "5e207272-9d61-57a4-a988-2f9595212cea",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-07-27",
+    "tags": [
+      "colline",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.67581,
+        4.018
+      ]
+    }
+  },
+  {
+    "code": "RU-2280",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "93b927c5-0565-58b2-8241-320a3917b7e2",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-04-08",
+    "tags": [
+      "humide",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.66819,
+        4.07073
+      ]
+    }
+  },
+  {
+    "code": "RU-2281",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "bad8e8b4-3a33-56ef-addb-33638a4e4647",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-07-17",
+    "tags": [
+      "humide",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.68417,
+        4.06196
+      ]
+    }
+  },
+  {
+    "code": "RU-2282",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7cfd18e7-ef31-593b-b3e5-c6be06548404",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-02",
+    "tags": [
+      "foret",
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.71616,
+        4.06787
+      ]
+    }
+  },
+  {
+    "code": "RU-2283",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "93b927c5-0565-58b2-8241-320a3917b7e2",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-08-05",
+    "tags": [
+      "ombre",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.71994,
+        4.02883
+      ]
+    }
+  },
+  {
+    "code": "RU-2284",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "ab450f60-6ce1-5cb5-92b3-bbbfece18d9e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-06",
+    "tags": [
+      "foret",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.68587,
+        4.04668
+      ]
+    }
+  },
+  {
+    "code": "RU-2285",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "badd76d3-34a4-5c17-a7cd-3b2cfc3dc9bd",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-06-07",
+    "tags": [
+      "humide",
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.67812,
+        4.07271
+      ]
+    }
+  },
+  {
+    "code": "RU-2286",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "3bef8712-c95b-52ae-801e-5de8f499ef43",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-10-11",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.7137,
+        4.03664
+      ]
+    }
+  },
+  {
+    "code": "RU-2287",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "07ea5a2b-98de-55ce-8c1f-a5ccaf4838ca",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-08-28",
+    "tags": [
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.72976,
+        4.04564
+      ]
+    }
+  },
+  {
+    "code": "RU-2288",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "5e207272-9d61-57a4-a988-2f9595212cea",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-12-14",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.74303,
+        4.04892
+      ]
+    }
+  },
+  {
+    "code": "RU-2289",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "8668e060-9052-52b4-9f3b-695fc32e9ab8",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-06-09",
+    "tags": [
+      "colline",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.71981,
+        4.03661
+      ]
+    }
+  },
+  {
+    "code": "RU-2290",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "7046cfee-1694-59eb-8eb8-2455d27f2d5e",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-05-21",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.72115,
+        4.03312
+      ]
+    }
+  },
+  {
+    "code": "RU-2291",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7cfd18e7-ef31-593b-b3e5-c6be06548404",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-11-26",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.69789,
+        4.02899
+      ]
+    }
+  },
+  {
+    "code": "RU-2292",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "07c59567-74a0-570d-bb0a-2b37df352aab",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-12-11",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.67618,
+        4.07231
+      ]
+    }
+  },
+  {
+    "code": "RU-2293",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "bad8e8b4-3a33-56ef-addb-33638a4e4647",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-12-10",
+    "tags": [
+      "proche-eau",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.70435,
+        4.00724
+      ]
+    }
+  },
+  {
+    "code": "RU-2294",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "7cfd18e7-ef31-593b-b3e5-c6be06548404",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-01-14",
+    "tags": [
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.70336,
+        4.08314
+      ]
+    }
+  },
+  {
+    "code": "RU-2295",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "07c59567-74a0-570d-bb0a-2b37df352aab",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-06-05",
+    "tags": [
+      "humide",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.72061,
+        4.04204
+      ]
+    }
+  },
+  {
+    "code": "RU-2296",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "07ea5a2b-98de-55ce-8c1f-a5ccaf4838ca",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-07-22",
+    "tags": [
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.66472,
+        4.03836
+      ]
+    }
+  },
+  {
+    "code": "RU-2297",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "5e207272-9d61-57a4-a988-2f9595212cea",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-12-05",
+    "tags": [
+      "colline",
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.71321,
+        4.04828
+      ]
+    }
+  },
+  {
+    "code": "RU-2298",
+    "site": "Douala-01",
+    "cooperative": "COOP-19",
+    "apiculteur_id": "8668e060-9052-52b4-9f3b-695fc32e9ab8",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-04-01",
+    "tags": [
+      "colline",
+      "foret",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.70313,
+        4.01933
+      ]
+    }
+  },
+  {
+    "code": "RU-2299",
+    "site": "Douala-01",
+    "cooperative": "COOP-17",
+    "apiculteur_id": "07ea5a2b-98de-55ce-8c1f-a5ccaf4838ca",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-05-10",
+    "tags": [
+      "humide",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.70484,
+        4.05038
+      ]
+    }
+  },
+  {
+    "code": "RU-2300",
+    "site": "Douala-01",
+    "cooperative": "COOP-18",
+    "apiculteur_id": "5e207272-9d61-57a4-a988-2f9595212cea",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-05-13",
+    "tags": [
+      "humide",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        9.70592,
+        4.04788
+      ]
+    }
+  },
+  {
+    "code": "RU-2301",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "a86e89c0-953c-529d-affe-a8e27b8dfaeb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-05-11",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.53076,
+        3.85979
+      ]
+    }
+  },
+  {
+    "code": "RU-2302",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "daabbf77-9902-5ce2-b13c-725534a35734",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-02-16",
+    "tags": [
+      "colline",
+      "foret",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.51421,
+        3.88662
+      ]
+    }
+  },
+  {
+    "code": "RU-2303",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "998c297d-067d-51b5-ba67-0035eb36513d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-03-22",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.50691,
+        3.89182
+      ]
+    }
+  },
+  {
+    "code": "RU-2304",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "b6d6e4e8-131c-5f3f-b539-f66f32983682",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-03-11",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.4908,
+        3.87224
+      ]
+    }
+  },
+  {
+    "code": "RU-2305",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "89f12f98-baae-519f-abcb-d650a1bacd47",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-09-13",
+    "tags": [
+      "colline",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.53974,
+        3.84588
+      ]
+    }
+  },
+  {
+    "code": "RU-2306",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "661df3f3-6d47-5f7a-975b-db86d603e331",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-02-21",
+    "tags": [
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.48001,
+        3.87648
+      ]
+    }
+  },
+  {
+    "code": "RU-2307",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "b6d6e4e8-131c-5f3f-b539-f66f32983682",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-08-09",
+    "tags": [
+      "foret",
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.48965,
+        3.8523
+      ]
+    }
+  },
+  {
+    "code": "RU-2308",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "305bcfe5-d7de-58ec-9991-fb3f682eb858",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-06-20",
+    "tags": [
+      "foret",
+      "plaine",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.54553,
+        3.87665
+      ]
+    }
+  },
+  {
+    "code": "RU-2309",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "661df3f3-6d47-5f7a-975b-db86d603e331",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-06-16",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.50843,
+        3.84789
+      ]
+    }
+  },
+  {
+    "code": "RU-2310",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "19834db3-d6f9-508b-951d-11eb2782c8f8",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-04-18",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.53052,
+        3.90082
+      ]
+    }
+  },
+  {
+    "code": "RU-2311",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "305bcfe5-d7de-58ec-9991-fb3f682eb858",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-11-20",
+    "tags": [
+      "colline",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.5492,
+        3.85006
+      ]
+    }
+  },
+  {
+    "code": "RU-2312",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "5c2918ee-b482-5916-8267-e5678a45152a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-07-24",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.51378,
+        3.86087
+      ]
+    }
+  },
+  {
+    "code": "RU-2313",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "b6d6e4e8-131c-5f3f-b539-f66f32983682",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-05-08",
+    "tags": [
+      "colline",
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.5306,
+        3.84896
+      ]
+    }
+  },
+  {
+    "code": "RU-2314",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "89f12f98-baae-519f-abcb-d650a1bacd47",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-04-09",
+    "tags": [
+      "colline"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.47888,
+        3.87137
+      ]
+    }
+  },
+  {
+    "code": "RU-2315",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "998c297d-067d-51b5-ba67-0035eb36513d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-10-05",
+    "tags": [
+      "foret",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.53594,
+        3.85498
+      ]
+    }
+  },
+  {
+    "code": "RU-2316",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "3239401a-445e-5b65-ad7b-35f546566139",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-12-20",
+    "tags": [
+      "humide",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.54304,
+        3.83745
+      ]
+    }
+  },
+  {
+    "code": "RU-2317",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "89f12f98-baae-519f-abcb-d650a1bacd47",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-12-16",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52286,
+        3.90071
+      ]
+    }
+  },
+  {
+    "code": "RU-2318",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "4a14c737-ba90-51e9-b7fa-34f87f8dcfea",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-02-20",
+    "tags": [
+      "colline",
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.50742,
+        3.89891
+      ]
+    }
+  },
+  {
+    "code": "RU-2319",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "3239401a-445e-5b65-ad7b-35f546566139",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-02-04",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52172,
+        3.84853
+      ]
+    }
+  },
+  {
+    "code": "RU-2320",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "daabbf77-9902-5ce2-b13c-725534a35734",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-05-27",
+    "tags": [
+      "foret",
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.55093,
+        3.87786
+      ]
+    }
+  },
+  {
+    "code": "RU-2321",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "998c297d-067d-51b5-ba67-0035eb36513d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-10-21",
+    "tags": [
+      "colline",
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.49456,
+        3.88454
+      ]
+    }
+  },
+  {
+    "code": "RU-2322",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "a86e89c0-953c-529d-affe-a8e27b8dfaeb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-01-10",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.53947,
+        3.84064
+      ]
+    }
+  },
+  {
+    "code": "RU-2323",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "a3a3ad0a-d5b1-59f3-a20d-a737ce9edae6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-03-18",
+    "tags": [
+      "foret",
+      "ombre",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.49561,
+        3.86535
+      ]
+    }
+  },
+  {
+    "code": "RU-2324",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "998c297d-067d-51b5-ba67-0035eb36513d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-10-06",
+    "tags": [
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.53153,
+        3.87555
+      ]
+    }
+  },
+  {
+    "code": "RU-2325",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "19834db3-d6f9-508b-951d-11eb2782c8f8",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-25",
+    "tags": [
+      "ombre",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52841,
+        3.87498
+      ]
+    }
+  },
+  {
+    "code": "RU-2326",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "305bcfe5-d7de-58ec-9991-fb3f682eb858",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-01-17",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.49095,
+        3.84586
+      ]
+    }
+  },
+  {
+    "code": "RU-2327",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "5c2918ee-b482-5916-8267-e5678a45152a",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-02-25",
+    "tags": [
+      "foret",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.50374,
+        3.88393
+      ]
+    }
+  },
+  {
+    "code": "RU-2328",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "b6d6e4e8-131c-5f3f-b539-f66f32983682",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-11-27",
+    "tags": [
+      "humide",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.51284,
+        3.83846
+      ]
+    }
+  },
+  {
+    "code": "RU-2329",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "a3a3ad0a-d5b1-59f3-a20d-a737ce9edae6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-12-09",
+    "tags": [
+      "plaine",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.56411,
+        3.86714
+      ]
+    }
+  },
+  {
+    "code": "RU-2330",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "998c297d-067d-51b5-ba67-0035eb36513d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-03-11",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.50227,
+        3.91125
+      ]
+    }
+  },
+  {
+    "code": "RU-2331",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "b6d6e4e8-131c-5f3f-b539-f66f32983682",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-03-19",
+    "tags": [
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.53849,
+        3.90469
+      ]
+    }
+  },
+  {
+    "code": "RU-2332",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "305bcfe5-d7de-58ec-9991-fb3f682eb858",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-06-07",
+    "tags": [
+      "ombre",
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52424,
+        3.83287
+      ]
+    }
+  },
+  {
+    "code": "RU-2333",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "998c297d-067d-51b5-ba67-0035eb36513d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-05-26",
+    "tags": [
+      "colline",
+      "plaine",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.51771,
+        3.83426
+      ]
+    }
+  },
+  {
+    "code": "RU-2334",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "3239401a-445e-5b65-ad7b-35f546566139",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-10",
+    "tags": [
+      "colline",
+      "humide",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52558,
+        3.88164
+      ]
+    }
+  },
+  {
+    "code": "RU-2335",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "305bcfe5-d7de-58ec-9991-fb3f682eb858",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-03-08",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52975,
+        3.90896
+      ]
+    }
+  },
+  {
+    "code": "RU-2336",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "4a14c737-ba90-51e9-b7fa-34f87f8dcfea",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-08-19",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52291,
+        3.83604
+      ]
+    }
+  },
+  {
+    "code": "RU-2337",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "3239401a-445e-5b65-ad7b-35f546566139",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2022-10-19",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.51986,
+        3.89491
+      ]
+    }
+  },
+  {
+    "code": "RU-2338",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "89f12f98-baae-519f-abcb-d650a1bacd47",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-02-23",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.55287,
+        3.89362
+      ]
+    }
+  },
+  {
+    "code": "RU-2339",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "998c297d-067d-51b5-ba67-0035eb36513d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-02",
+    "tags": [
+      "humide",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.51542,
+        3.87219
+      ]
+    }
+  },
+  {
+    "code": "RU-2340",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "a86e89c0-953c-529d-affe-a8e27b8dfaeb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-02-20",
+    "tags": [
+      "colline",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.55594,
+        3.89282
+      ]
+    }
+  },
+  {
+    "code": "RU-2341",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "a3a3ad0a-d5b1-59f3-a20d-a737ce9edae6",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-02-23",
+    "tags": [
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.49045,
+        3.90165
+      ]
+    }
+  },
+  {
+    "code": "RU-2342",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "5c2918ee-b482-5916-8267-e5678a45152a",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-10-04",
+    "tags": [
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.5253,
+        3.84855
+      ]
+    }
+  },
+  {
+    "code": "RU-2343",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "b6d6e4e8-131c-5f3f-b539-f66f32983682",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-04-07",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52089,
+        3.8597
+      ]
+    }
+  },
+  {
+    "code": "RU-2344",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "305bcfe5-d7de-58ec-9991-fb3f682eb858",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-06-24",
+    "tags": [
+      "foret",
+      "ombre",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.51891,
+        3.88476
+      ]
+    }
+  },
+  {
+    "code": "RU-2345",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "998c297d-067d-51b5-ba67-0035eb36513d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-09-13",
+    "tags": [
+      "foret",
+      "ombre",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.5169,
+        3.88139
+      ]
+    }
+  },
+  {
+    "code": "RU-2346",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "a86e89c0-953c-529d-affe-a8e27b8dfaeb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-06-21",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.48528,
+        3.86786
+      ]
+    }
+  },
+  {
+    "code": "RU-2347",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "89f12f98-baae-519f-abcb-d650a1bacd47",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-02-07",
+    "tags": [
+      "colline",
+      "foret",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52313,
+        3.87021
+      ]
+    }
+  },
+  {
+    "code": "RU-2348",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-22",
+    "apiculteur_id": "4a14c737-ba90-51e9-b7fa-34f87f8dcfea",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-12-16",
+    "tags": [
+      "humide",
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52093,
+        3.88631
+      ]
+    }
+  },
+  {
+    "code": "RU-2349",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-20",
+    "apiculteur_id": "3239401a-445e-5b65-ad7b-35f546566139",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-21",
+    "tags": [
+      "colline",
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.52005,
+        3.90616
+      ]
+    }
+  },
+  {
+    "code": "RU-2350",
+    "site": "Yaounde-01",
+    "cooperative": "COOP-21",
+    "apiculteur_id": "daabbf77-9902-5ce2-b13c-725534a35734",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-03-01",
+    "tags": [
+      "foret",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        11.49499,
+        3.88825
+      ]
+    }
+  },
+  {
+    "code": "RU-2351",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "bc53fd4e-1884-57dd-8490-bdaac0ac26db",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-12",
+    "tags": [
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.40862,
+        5.49107
+      ]
+    }
+  },
+  {
+    "code": "RU-2352",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "b96fb274-9a4b-5642-b1e4-95c67347c974",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-04-09",
+    "tags": [
+      "humide",
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.38061,
+        5.4965
+      ]
+    }
+  },
+  {
+    "code": "RU-2353",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "6f669b30-7536-5b2c-b909-7c3e9d6b6462",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-11-18",
+    "tags": [
+      "humide",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41982,
+        5.47259
+      ]
+    }
+  },
+  {
+    "code": "RU-2354",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "af363193-62ae-57d9-92e2-b00043d00c1d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-04-07",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41084,
+        5.50602
+      ]
+    }
+  },
+  {
+    "code": "RU-2355",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "0fb723a9-776a-5234-97cc-ade29873096d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-10-10",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41457,
+        5.44216
+      ]
+    }
+  },
+  {
+    "code": "RU-2356",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "dbf2e757-72c8-56e1-b929-f4f14e388afb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-08-04",
+    "tags": [
+      "ombre"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.43066,
+        5.46052
+      ]
+    }
+  },
+  {
+    "code": "RU-2357",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "d99ede0a-89e2-58cb-896a-ab82b5c554ed",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-04-25",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.42761,
+        5.51556
+      ]
+    }
+  },
+  {
+    "code": "RU-2358",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "262ab2f7-2c9d-58cf-9f73-a02de90f660e",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-07-20",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.44778,
+        5.47752
+      ]
+    }
+  },
+  {
+    "code": "RU-2359",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "6f669b30-7536-5b2c-b909-7c3e9d6b6462",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-06-10",
+    "tags": [
+      "humide",
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.43335,
+        5.45693
+      ]
+    }
+  },
+  {
+    "code": "RU-2360",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "af363193-62ae-57d9-92e2-b00043d00c1d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-11-11",
+    "tags": [
+      "humide",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41158,
+        5.47829
+      ]
+    }
+  },
+  {
+    "code": "RU-2361",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "0fb723a9-776a-5234-97cc-ade29873096d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-26",
+    "tags": [
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.44512,
+        5.45078
+      ]
+    }
+  },
+  {
+    "code": "RU-2362",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "6f669b30-7536-5b2c-b909-7c3e9d6b6462",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2025-06-26",
+    "tags": [
+      "colline",
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.46302,
+        5.48939
+      ]
+    }
+  },
+  {
+    "code": "RU-2363",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "d99ede0a-89e2-58cb-896a-ab82b5c554ed",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-10-09",
+    "tags": [
+      "humide",
+      "plaine",
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.4132,
+        5.47842
+      ]
+    }
+  },
+  {
+    "code": "RU-2364",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "5a0773d8-c8d9-5919-a2f6-5a4b6c884c08",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-02-10",
+    "tags": [
+      "plaine",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.43906,
+        5.44079
+      ]
+    }
+  },
+  {
+    "code": "RU-2365",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "6f669b30-7536-5b2c-b909-7c3e9d6b6462",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-07-08",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.39395,
+        5.47934
+      ]
+    }
+  },
+  {
+    "code": "RU-2366",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "af363193-62ae-57d9-92e2-b00043d00c1d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-05-06",
+    "tags": [
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.40702,
+        5.51528
+      ]
+    }
+  },
+  {
+    "code": "RU-2367",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "262ab2f7-2c9d-58cf-9f73-a02de90f660e",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-10-01",
+    "tags": [
+      "plaine",
+      "proche-eau",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.43767,
+        5.44501
+      ]
+    }
+  },
+  {
+    "code": "RU-2368",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "9a2fb14b-df03-541a-ac19-7b81c118d468",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-03-20",
+    "tags": [
+      "foret",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.40463,
+        5.45241
+      ]
+    }
+  },
+  {
+    "code": "RU-2369",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "d99ede0a-89e2-58cb-896a-ab82b5c554ed",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-05-12",
+    "tags": [
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41943,
+        5.50803
+      ]
+    }
+  },
+  {
+    "code": "RU-2370",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "b96fb274-9a4b-5642-b1e4-95c67347c974",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-08-09",
+    "tags": [
+      "savane",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.42027,
+        5.47656
+      ]
+    }
+  },
+  {
+    "code": "RU-2371",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "6f669b30-7536-5b2c-b909-7c3e9d6b6462",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-09-07",
+    "tags": [
+      "ombre",
+      "plaine",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41192,
+        5.47311
+      ]
+    }
+  },
+  {
+    "code": "RU-2372",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "d99ede0a-89e2-58cb-896a-ab82b5c554ed",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2024-05-22",
+    "tags": [
+      "foret",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41972,
+        5.50553
+      ]
+    }
+  },
+  {
+    "code": "RU-2373",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "5a0773d8-c8d9-5919-a2f6-5a4b6c884c08",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-09-28",
+    "tags": [
+      "proche-eau",
+      "savane",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.37902,
+        5.46602
+      ]
+    }
+  },
+  {
+    "code": "RU-2374",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "dbf2e757-72c8-56e1-b929-f4f14e388afb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-03-05",
+    "tags": [
+      "colline",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.42851,
+        5.50076
+      ]
+    }
+  },
+  {
+    "code": "RU-2375",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "af363193-62ae-57d9-92e2-b00043d00c1d",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-06-10",
+    "tags": [
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.39102,
+        5.45639
+      ]
+    }
+  },
+  {
+    "code": "RU-2376",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "262ab2f7-2c9d-58cf-9f73-a02de90f660e",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-08-15",
+    "tags": [
+      "ombre",
+      "plaine",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41717,
+        5.49013
+      ]
+    }
+  },
+  {
+    "code": "RU-2377",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "dbf2e757-72c8-56e1-b929-f4f14e388afb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-01-22",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.44161,
+        5.50713
+      ]
+    }
+  },
+  {
+    "code": "RU-2378",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "bc53fd4e-1884-57dd-8490-bdaac0ac26db",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-12-07",
+    "tags": [
+      "colline",
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41193,
+        5.49365
+      ]
+    }
+  },
+  {
+    "code": "RU-2379",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "b96fb274-9a4b-5642-b1e4-95c67347c974",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-03-09",
+    "tags": [
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41572,
+        5.48271
+      ]
+    }
+  },
+  {
+    "code": "RU-2380",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "9a2fb14b-df03-541a-ac19-7b81c118d468",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-05-24",
+    "tags": [
+      "foret",
+      "ombre",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.38655,
+        5.49789
+      ]
+    }
+  },
+  {
+    "code": "RU-2381",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "28dee77a-bdbd-5c52-9015-3e540b2e4e58",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-02-16",
+    "tags": [
+      "proche-eau"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.45359,
+        5.48263
+      ]
+    }
+  },
+  {
+    "code": "RU-2382",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "0fb723a9-776a-5234-97cc-ade29873096d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-04-05",
+    "tags": [
+      "colline",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.42855,
+        5.52125
+      ]
+    }
+  },
+  {
+    "code": "RU-2383",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "13eb37e5-80ba-553d-a7fc-e94e0a87dc82",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-04-07",
+    "tags": [
+      "humide",
+      "plaine"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.40169,
+        5.47277
+      ]
+    }
+  },
+  {
+    "code": "RU-2384",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "af363193-62ae-57d9-92e2-b00043d00c1d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2022-09-11",
+    "tags": [
+      "foret",
+      "plaine",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.37971,
+        5.46994
+      ]
+    }
+  },
+  {
+    "code": "RU-2385",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "5a0773d8-c8d9-5919-a2f6-5a4b6c884c08",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2022-05-02",
+    "tags": [
+      "proche-eau",
+      "soleil",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.42785,
+        5.49067
+      ]
+    }
+  },
+  {
+    "code": "RU-2386",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "9a2fb14b-df03-541a-ac19-7b81c118d468",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-07-17",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.44963,
+        5.51197
+      ]
+    }
+  },
+  {
+    "code": "RU-2387",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "bc53fd4e-1884-57dd-8490-bdaac0ac26db",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-06-08",
+    "tags": [
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.43389,
+        5.50886
+      ]
+    }
+  },
+  {
+    "code": "RU-2388",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "5a0773d8-c8d9-5919-a2f6-5a4b6c884c08",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-03-10",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.45856,
+        5.46407
+      ]
+    }
+  },
+  {
+    "code": "RU-2389",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "dbf2e757-72c8-56e1-b929-f4f14e388afb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-02-07",
+    "tags": [
+      "colline",
+      "foret",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.44757,
+        5.45716
+      ]
+    }
+  },
+  {
+    "code": "RU-2390",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "bc53fd4e-1884-57dd-8490-bdaac0ac26db",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2021-08-21",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.44533,
+        5.48378
+      ]
+    }
+  },
+  {
+    "code": "RU-2391",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "5a0773d8-c8d9-5919-a2f6-5a4b6c884c08",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2021-02-09",
+    "tags": [
+      "foret",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.40619,
+        5.484
+      ]
+    }
+  },
+  {
+    "code": "RU-2392",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "dbf2e757-72c8-56e1-b929-f4f14e388afb",
+    "espece": "Apis mellifera",
+    "actif": true,
+    "date_installation": "2023-02-14",
+    "tags": [
+      "colline",
+      "proche-eau",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.4362,
+        5.50088
+      ]
+    }
+  },
+  {
+    "code": "RU-2393",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "af363193-62ae-57d9-92e2-b00043d00c1d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-11-27",
+    "tags": [
+      "foret",
+      "humide",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.38135,
+        5.47135
+      ]
+    }
+  },
+  {
+    "code": "RU-2394",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "b96fb274-9a4b-5642-b1e4-95c67347c974",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-10-12",
+    "tags": [
+      "foret",
+      "plaine",
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.41239,
+        5.45559
+      ]
+    }
+  },
+  {
+    "code": "RU-2395",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "dbf2e757-72c8-56e1-b929-f4f14e388afb",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-04-24",
+    "tags": [
+      "foret"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.42591,
+        5.48892
+      ]
+    }
+  },
+  {
+    "code": "RU-2396",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "bc53fd4e-1884-57dd-8490-bdaac0ac26db",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-01-09",
+    "tags": [
+      "foret",
+      "humide",
+      "savane"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.44106,
+        5.49536
+      ]
+    }
+  },
+  {
+    "code": "RU-2397",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "b96fb274-9a4b-5642-b1e4-95c67347c974",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2023-02-12",
+    "tags": [
+      "vent"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.42305,
+        5.43703
+      ]
+    }
+  },
+  {
+    "code": "RU-2398",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-25",
+    "apiculteur_id": "6f669b30-7536-5b2c-b909-7c3e9d6b6462",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2024-09-12",
+    "tags": [
+      "ombre",
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.38288,
+        5.48675
+      ]
+    }
+  },
+  {
+    "code": "RU-2399",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-23",
+    "apiculteur_id": "bc53fd4e-1884-57dd-8490-bdaac0ac26db",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-04-12",
+    "tags": [
+      "humide"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.38365,
+        5.49994
+      ]
+    }
+  },
+  {
+    "code": "RU-2400",
+    "site": "Bafoussam-01",
+    "cooperative": "COOP-24",
+    "apiculteur_id": "0fb723a9-776a-5234-97cc-ade29873096d",
+    "espece": "Apis mellifera adansonii",
+    "actif": true,
+    "date_installation": "2025-08-08",
+    "tags": [
+      "plaine",
+      "proche-eau",
+      "soleil"
+    ],
+    "position": {
+      "type": "Point",
+      "coordinates": [
+        10.42532,
+        5.45568
+      ]
+    }
+  }
+]

@@ -1,0 +1,5616 @@
+[
+  {
+    "ruche_code": "RU-2001",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 20.3,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2001",
+    "date_recolte": "2026-06-23",
+    "quantite_kg": 7.1,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2001",
+    "date_recolte": "2026-11-15",
+    "quantite_kg": 6.4,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2002",
+    "date_recolte": "2026-03-27",
+    "quantite_kg": 10.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2002",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 14.5,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2002",
+    "date_recolte": "2026-11-24",
+    "quantite_kg": 7.6,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2003",
+    "date_recolte": "2026-06-10",
+    "quantite_kg": 10.5,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2003",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 17.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2003",
+    "date_recolte": "2026-11-12",
+    "quantite_kg": 7.5,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2004",
+    "date_recolte": "2026-11-24",
+    "quantite_kg": 6.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2005",
+    "date_recolte": "2026-11-06",
+    "quantite_kg": 12.4,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2006",
+    "date_recolte": "2026-03-25",
+    "quantite_kg": 6.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2006",
+    "date_recolte": "2026-04-15",
+    "quantite_kg": 6.0,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2007",
+    "date_recolte": "2026-03-13",
+    "quantite_kg": 11.7,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2007",
+    "date_recolte": "2026-07-10",
+    "quantite_kg": 9.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2007",
+    "date_recolte": "2026-11-22",
+    "quantite_kg": 12.1,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2008",
+    "date_recolte": "2026-04-08",
+    "quantite_kg": 6.5,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2009",
+    "date_recolte": "2026-03-09",
+    "quantite_kg": 4.3,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2009",
+    "date_recolte": "2026-05-05",
+    "quantite_kg": 19.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2009",
+    "date_recolte": "2026-06-05",
+    "quantite_kg": 7.7,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2010",
+    "date_recolte": "2026-04-03",
+    "quantite_kg": 14.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2011",
+    "date_recolte": "2026-03-12",
+    "quantite_kg": 12.8,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2011",
+    "date_recolte": "2026-05-17",
+    "quantite_kg": 20.1,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2012",
+    "date_recolte": "2026-11-13",
+    "quantite_kg": 12.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2013",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 4.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2013",
+    "date_recolte": "2026-05-20",
+    "quantite_kg": 18.7,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2013",
+    "date_recolte": "2026-11-25",
+    "quantite_kg": 16.1,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2014",
+    "date_recolte": "2026-05-04",
+    "quantite_kg": 12.5,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2015",
+    "date_recolte": "2026-04-04",
+    "quantite_kg": 11.0,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2015",
+    "date_recolte": "2026-05-07",
+    "quantite_kg": 17.4,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2015",
+    "date_recolte": "2026-06-11",
+    "quantite_kg": 7.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2016",
+    "date_recolte": "2026-04-02",
+    "quantite_kg": 9.6,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2016",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 12.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2016",
+    "date_recolte": "2026-07-28",
+    "quantite_kg": 17.8,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2017",
+    "date_recolte": "2026-04-16",
+    "quantite_kg": 8.3,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2017",
+    "date_recolte": "2026-06-09",
+    "quantite_kg": 21.1,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2017",
+    "date_recolte": "2026-07-02",
+    "quantite_kg": 14.5,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2018",
+    "date_recolte": "2026-03-28",
+    "quantite_kg": 4.2,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2018",
+    "date_recolte": "2026-05-22",
+    "quantite_kg": 4.9,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2018",
+    "date_recolte": "2026-11-13",
+    "quantite_kg": 13.0,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2019",
+    "date_recolte": "2026-03-21",
+    "quantite_kg": 18.8,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2020",
+    "date_recolte": "2026-03-14",
+    "quantite_kg": 17.4,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2021",
+    "date_recolte": "2026-03-17",
+    "quantite_kg": 13.0,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2021",
+    "date_recolte": "2026-07-04",
+    "quantite_kg": 21.5,
+    "type_miel": "mangrove",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2022",
+    "date_recolte": "2026-05-27",
+    "quantite_kg": 7.1,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2022",
+    "date_recolte": "2026-11-18",
+    "quantite_kg": 5.1,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2023",
+    "date_recolte": "2026-04-05",
+    "quantite_kg": 4.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2023",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 12.4,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2023",
+    "date_recolte": "2026-06-25",
+    "quantite_kg": 16.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2024",
+    "date_recolte": "2026-05-24",
+    "quantite_kg": 5.3,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2024",
+    "date_recolte": "2026-06-27",
+    "quantite_kg": 10.8,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2024",
+    "date_recolte": "2026-11-04",
+    "quantite_kg": 21.8,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2025",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 16.8,
+    "type_miel": "mangrove",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2026",
+    "date_recolte": "2026-05-25",
+    "quantite_kg": 8.2,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2026",
+    "date_recolte": "2026-06-20",
+    "quantite_kg": 20.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2027",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 12.7,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2028",
+    "date_recolte": "2026-03-13",
+    "quantite_kg": 7.0,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2028",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 19.4,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2029",
+    "date_recolte": "2026-03-21",
+    "quantite_kg": 5.3,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2030",
+    "date_recolte": "2026-03-15",
+    "quantite_kg": 16.4,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2030",
+    "date_recolte": "2026-06-27",
+    "quantite_kg": 7.4,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2031",
+    "date_recolte": "2026-11-28",
+    "quantite_kg": 13.9,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2032",
+    "date_recolte": "2026-03-20",
+    "quantite_kg": 17.8,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2032",
+    "date_recolte": "2026-04-21",
+    "quantite_kg": 9.0,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2033",
+    "date_recolte": "2026-07-16",
+    "quantite_kg": 13.8,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2034",
+    "date_recolte": "2026-04-27",
+    "quantite_kg": 16.6,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2035",
+    "date_recolte": "2026-04-23",
+    "quantite_kg": 20.4,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2035",
+    "date_recolte": "2026-07-14",
+    "quantite_kg": 12.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2036",
+    "date_recolte": "2026-03-09",
+    "quantite_kg": 13.8,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2036",
+    "date_recolte": "2026-06-23",
+    "quantite_kg": 6.3,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2036",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 10.4,
+    "type_miel": "mangrove",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2037",
+    "date_recolte": "2026-03-17",
+    "quantite_kg": 10.6,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2037",
+    "date_recolte": "2026-05-10",
+    "quantite_kg": 18.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2037",
+    "date_recolte": "2026-06-23",
+    "quantite_kg": 18.7,
+    "type_miel": "mangrove",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2038",
+    "date_recolte": "2026-03-16",
+    "quantite_kg": 5.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2038",
+    "date_recolte": "2026-04-24",
+    "quantite_kg": 15.0,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2038",
+    "date_recolte": "2026-05-16",
+    "quantite_kg": 6.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2039",
+    "date_recolte": "2026-05-15",
+    "quantite_kg": 7.2,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2039",
+    "date_recolte": "2026-06-07",
+    "quantite_kg": 14.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2039",
+    "date_recolte": "2026-07-18",
+    "quantite_kg": 20.6,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2040",
+    "date_recolte": "2026-11-19",
+    "quantite_kg": 21.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2041",
+    "date_recolte": "2026-05-25",
+    "quantite_kg": 13.3,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2041",
+    "date_recolte": "2026-06-28",
+    "quantite_kg": 13.3,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2042",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 19.5,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2042",
+    "date_recolte": "2026-11-20",
+    "quantite_kg": 7.8,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2043",
+    "date_recolte": "2026-03-28",
+    "quantite_kg": 11.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2043",
+    "date_recolte": "2026-05-24",
+    "quantite_kg": 21.2,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2044",
+    "date_recolte": "2026-03-11",
+    "quantite_kg": 13.5,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2044",
+    "date_recolte": "2026-07-06",
+    "quantite_kg": 20.4,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2044",
+    "date_recolte": "2026-11-21",
+    "quantite_kg": 4.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2045",
+    "date_recolte": "2026-05-11",
+    "quantite_kg": 9.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2045",
+    "date_recolte": "2026-07-19",
+    "quantite_kg": 10.4,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2046",
+    "date_recolte": "2026-03-07",
+    "quantite_kg": 4.5,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2046",
+    "date_recolte": "2026-04-06",
+    "quantite_kg": 20.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2047",
+    "date_recolte": "2026-06-12",
+    "quantite_kg": 12.4,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2047",
+    "date_recolte": "2026-07-15",
+    "quantite_kg": 14.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2047",
+    "date_recolte": "2026-11-07",
+    "quantite_kg": 17.2,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2048",
+    "date_recolte": "2026-06-12",
+    "quantite_kg": 21.8,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2049",
+    "date_recolte": "2026-03-11",
+    "quantite_kg": 15.6,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2049",
+    "date_recolte": "2026-07-11",
+    "quantite_kg": 20.7,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2050",
+    "date_recolte": "2026-06-18",
+    "quantite_kg": 7.1,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2050",
+    "date_recolte": "2026-11-23",
+    "quantite_kg": 12.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2051",
+    "date_recolte": "2026-03-04",
+    "quantite_kg": 7.4,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2052",
+    "date_recolte": "2026-05-22",
+    "quantite_kg": 15.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2053",
+    "date_recolte": "2026-04-04",
+    "quantite_kg": 15.7,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2053",
+    "date_recolte": "2026-06-10",
+    "quantite_kg": 18.3,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2054",
+    "date_recolte": "2026-05-07",
+    "quantite_kg": 7.4,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2055",
+    "date_recolte": "2026-05-10",
+    "quantite_kg": 9.8,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2055",
+    "date_recolte": "2026-06-21",
+    "quantite_kg": 14.5,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2056",
+    "date_recolte": "2026-06-06",
+    "quantite_kg": 5.7,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2056",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 19.8,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2057",
+    "date_recolte": "2026-07-14",
+    "quantite_kg": 6.0,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2058",
+    "date_recolte": "2026-05-02",
+    "quantite_kg": 18.0,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2058",
+    "date_recolte": "2026-07-19",
+    "quantite_kg": 7.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2058",
+    "date_recolte": "2026-11-24",
+    "quantite_kg": 10.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2059",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 5.6,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2060",
+    "date_recolte": "2026-05-17",
+    "quantite_kg": 9.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2060",
+    "date_recolte": "2026-07-11",
+    "quantite_kg": 19.2,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2061",
+    "date_recolte": "2026-06-26",
+    "quantite_kg": 21.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2061",
+    "date_recolte": "2026-11-06",
+    "quantite_kg": 19.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2062",
+    "date_recolte": "2026-06-28",
+    "quantite_kg": 19.8,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2062",
+    "date_recolte": "2026-07-11",
+    "quantite_kg": 10.4,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2063",
+    "date_recolte": "2026-05-21",
+    "quantite_kg": 4.9,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2063",
+    "date_recolte": "2026-06-11",
+    "quantite_kg": 9.7,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2064",
+    "date_recolte": "2026-04-12",
+    "quantite_kg": 12.9,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2064",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 13.0,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2065",
+    "date_recolte": "2026-03-08",
+    "quantite_kg": 4.7,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2065",
+    "date_recolte": "2026-04-03",
+    "quantite_kg": 5.4,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2066",
+    "date_recolte": "2026-06-04",
+    "quantite_kg": 10.6,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2067",
+    "date_recolte": "2026-04-18",
+    "quantite_kg": 11.4,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2068",
+    "date_recolte": "2026-03-25",
+    "quantite_kg": 5.7,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2068",
+    "date_recolte": "2026-05-02",
+    "quantite_kg": 5.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2069",
+    "date_recolte": "2026-07-08",
+    "quantite_kg": 10.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2069",
+    "date_recolte": "2026-11-23",
+    "quantite_kg": 10.7,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2070",
+    "date_recolte": "2026-05-27",
+    "quantite_kg": 18.4,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2070",
+    "date_recolte": "2026-06-02",
+    "quantite_kg": 16.3,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2071",
+    "date_recolte": "2026-04-12",
+    "quantite_kg": 13.6,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2071",
+    "date_recolte": "2026-05-04",
+    "quantite_kg": 15.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2071",
+    "date_recolte": "2026-11-11",
+    "quantite_kg": 9.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2072",
+    "date_recolte": "2026-04-05",
+    "quantite_kg": 10.2,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2072",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 8.7,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2073",
+    "date_recolte": "2026-05-27",
+    "quantite_kg": 7.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2074",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 13.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2074",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 8.8,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2075",
+    "date_recolte": "2026-03-08",
+    "quantite_kg": 16.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2075",
+    "date_recolte": "2026-06-24",
+    "quantite_kg": 15.3,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2075",
+    "date_recolte": "2026-07-14",
+    "quantite_kg": 13.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2076",
+    "date_recolte": "2026-03-05",
+    "quantite_kg": 9.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2077",
+    "date_recolte": "2026-05-03",
+    "quantite_kg": 15.4,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2077",
+    "date_recolte": "2026-11-09",
+    "quantite_kg": 4.7,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2078",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 13.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2078",
+    "date_recolte": "2026-07-18",
+    "quantite_kg": 15.2,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2079",
+    "date_recolte": "2026-04-24",
+    "quantite_kg": 6.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2080",
+    "date_recolte": "2026-03-12",
+    "quantite_kg": 12.1,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2080",
+    "date_recolte": "2026-07-12",
+    "quantite_kg": 12.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2080",
+    "date_recolte": "2026-11-09",
+    "quantite_kg": 16.6,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2081",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 12.6,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2082",
+    "date_recolte": "2026-11-26",
+    "quantite_kg": 5.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2083",
+    "date_recolte": "2026-03-08",
+    "quantite_kg": 7.2,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2083",
+    "date_recolte": "2026-04-10",
+    "quantite_kg": 8.8,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2083",
+    "date_recolte": "2026-06-16",
+    "quantite_kg": 21.6,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2084",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 11.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2084",
+    "date_recolte": "2026-06-23",
+    "quantite_kg": 11.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2084",
+    "date_recolte": "2026-11-21",
+    "quantite_kg": 18.6,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2085",
+    "date_recolte": "2026-05-02",
+    "quantite_kg": 10.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2085",
+    "date_recolte": "2026-07-03",
+    "quantite_kg": 13.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2086",
+    "date_recolte": "2026-04-13",
+    "quantite_kg": 10.4,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2086",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 17.8,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2086",
+    "date_recolte": "2026-11-19",
+    "quantite_kg": 15.9,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2087",
+    "date_recolte": "2026-04-13",
+    "quantite_kg": 10.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2087",
+    "date_recolte": "2026-05-10",
+    "quantite_kg": 10.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2087",
+    "date_recolte": "2026-07-01",
+    "quantite_kg": 14.9,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2088",
+    "date_recolte": "2026-04-01",
+    "quantite_kg": 4.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2088",
+    "date_recolte": "2026-06-19",
+    "quantite_kg": 11.1,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2088",
+    "date_recolte": "2026-07-18",
+    "quantite_kg": 5.7,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2089",
+    "date_recolte": "2026-07-14",
+    "quantite_kg": 5.0,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2089",
+    "date_recolte": "2026-11-10",
+    "quantite_kg": 13.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2090",
+    "date_recolte": "2026-07-08",
+    "quantite_kg": 10.1,
+    "type_miel": "mangrove",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2091",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 10.7,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2091",
+    "date_recolte": "2026-06-23",
+    "quantite_kg": 8.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2092",
+    "date_recolte": "2026-03-23",
+    "quantite_kg": 7.0,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2092",
+    "date_recolte": "2026-05-04",
+    "quantite_kg": 21.1,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2092",
+    "date_recolte": "2026-11-25",
+    "quantite_kg": 9.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2093",
+    "date_recolte": "2026-05-19",
+    "quantite_kg": 12.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2094",
+    "date_recolte": "2026-04-20",
+    "quantite_kg": 12.4,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2094",
+    "date_recolte": "2026-11-06",
+    "quantite_kg": 15.0,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2095",
+    "date_recolte": "2026-03-21",
+    "quantite_kg": 7.5,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2095",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 16.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2096",
+    "date_recolte": "2026-04-22",
+    "quantite_kg": 17.0,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2096",
+    "date_recolte": "2026-06-24",
+    "quantite_kg": 11.7,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2096",
+    "date_recolte": "2026-07-17",
+    "quantite_kg": 13.4,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2097",
+    "date_recolte": "2026-07-01",
+    "quantite_kg": 4.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2098",
+    "date_recolte": "2026-03-25",
+    "quantite_kg": 10.7,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2098",
+    "date_recolte": "2026-07-04",
+    "quantite_kg": 8.1,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2099",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 9.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2099",
+    "date_recolte": "2026-05-27",
+    "quantite_kg": 14.1,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2099",
+    "date_recolte": "2026-07-01",
+    "quantite_kg": 8.6,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2100",
+    "date_recolte": "2026-05-09",
+    "quantite_kg": 9.2,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2101",
+    "date_recolte": "2026-03-26",
+    "quantite_kg": 13.5,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2101",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 6.5,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2102",
+    "date_recolte": "2026-04-14",
+    "quantite_kg": 14.2,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2102",
+    "date_recolte": "2026-05-23",
+    "quantite_kg": 5.4,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2103",
+    "date_recolte": "2026-05-24",
+    "quantite_kg": 18.7,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2103",
+    "date_recolte": "2026-07-16",
+    "quantite_kg": 5.6,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2103",
+    "date_recolte": "2026-11-27",
+    "quantite_kg": 5.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2104",
+    "date_recolte": "2026-03-20",
+    "quantite_kg": 21.6,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2104",
+    "date_recolte": "2026-07-03",
+    "quantite_kg": 14.7,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2105",
+    "date_recolte": "2026-05-01",
+    "quantite_kg": 12.4,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2106",
+    "date_recolte": "2026-03-27",
+    "quantite_kg": 16.8,
+    "type_miel": "mangrove",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2107",
+    "date_recolte": "2026-07-12",
+    "quantite_kg": 20.2,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2107",
+    "date_recolte": "2026-11-08",
+    "quantite_kg": 16.0,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2108",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 17.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2108",
+    "date_recolte": "2026-07-13",
+    "quantite_kg": 9.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2108",
+    "date_recolte": "2026-11-13",
+    "quantite_kg": 9.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2109",
+    "date_recolte": "2026-04-16",
+    "quantite_kg": 10.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2109",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 8.9,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2110",
+    "date_recolte": "2026-03-25",
+    "quantite_kg": 15.1,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2110",
+    "date_recolte": "2026-04-13",
+    "quantite_kg": 21.8,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2111",
+    "date_recolte": "2026-03-24",
+    "quantite_kg": 15.5,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2111",
+    "date_recolte": "2026-04-08",
+    "quantite_kg": 19.7,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2111",
+    "date_recolte": "2026-07-02",
+    "quantite_kg": 8.5,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2112",
+    "date_recolte": "2026-03-08",
+    "quantite_kg": 18.9,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2112",
+    "date_recolte": "2026-04-17",
+    "quantite_kg": 15.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2112",
+    "date_recolte": "2026-06-09",
+    "quantite_kg": 21.7,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2113",
+    "date_recolte": "2026-11-21",
+    "quantite_kg": 4.9,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2114",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 14.8,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2115",
+    "date_recolte": "2026-07-08",
+    "quantite_kg": 6.6,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2116",
+    "date_recolte": "2026-06-12",
+    "quantite_kg": 15.2,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2116",
+    "date_recolte": "2026-11-01",
+    "quantite_kg": 13.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2117",
+    "date_recolte": "2026-03-17",
+    "quantite_kg": 12.5,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2118",
+    "date_recolte": "2026-03-24",
+    "quantite_kg": 21.4,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2118",
+    "date_recolte": "2026-04-18",
+    "quantite_kg": 12.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2118",
+    "date_recolte": "2026-07-01",
+    "quantite_kg": 13.4,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2119",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 15.8,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2119",
+    "date_recolte": "2026-11-20",
+    "quantite_kg": 20.8,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2120",
+    "date_recolte": "2026-03-01",
+    "quantite_kg": 7.9,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2120",
+    "date_recolte": "2026-06-05",
+    "quantite_kg": 14.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2121",
+    "date_recolte": "2026-06-09",
+    "quantite_kg": 11.0,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2122",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 19.7,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2122",
+    "date_recolte": "2026-06-24",
+    "quantite_kg": 16.3,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2122",
+    "date_recolte": "2026-07-07",
+    "quantite_kg": 11.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2123",
+    "date_recolte": "2026-03-27",
+    "quantite_kg": 14.6,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2123",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 12.6,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2123",
+    "date_recolte": "2026-06-02",
+    "quantite_kg": 20.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2124",
+    "date_recolte": "2026-04-06",
+    "quantite_kg": 4.9,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2124",
+    "date_recolte": "2026-05-22",
+    "quantite_kg": 5.6,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2125",
+    "date_recolte": "2026-05-01",
+    "quantite_kg": 12.8,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2125",
+    "date_recolte": "2026-06-17",
+    "quantite_kg": 7.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2126",
+    "date_recolte": "2026-04-27",
+    "quantite_kg": 9.1,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2126",
+    "date_recolte": "2026-05-13",
+    "quantite_kg": 8.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2127",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 9.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2128",
+    "date_recolte": "2026-04-12",
+    "quantite_kg": 5.5,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2128",
+    "date_recolte": "2026-11-27",
+    "quantite_kg": 14.6,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2129",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 17.2,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2129",
+    "date_recolte": "2026-06-08",
+    "quantite_kg": 7.3,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2130",
+    "date_recolte": "2026-06-07",
+    "quantite_kg": 15.4,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2131",
+    "date_recolte": "2026-05-09",
+    "quantite_kg": 18.1,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2132",
+    "date_recolte": "2026-05-13",
+    "quantite_kg": 21.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2132",
+    "date_recolte": "2026-06-20",
+    "quantite_kg": 9.5,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2132",
+    "date_recolte": "2026-07-23",
+    "quantite_kg": 19.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2133",
+    "date_recolte": "2026-06-26",
+    "quantite_kg": 14.1,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2133",
+    "date_recolte": "2026-07-26",
+    "quantite_kg": 11.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2134",
+    "date_recolte": "2026-06-02",
+    "quantite_kg": 9.4,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2135",
+    "date_recolte": "2026-07-08",
+    "quantite_kg": 10.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2136",
+    "date_recolte": "2026-03-14",
+    "quantite_kg": 6.7,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2136",
+    "date_recolte": "2026-04-06",
+    "quantite_kg": 17.7,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2136",
+    "date_recolte": "2026-11-24",
+    "quantite_kg": 10.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2137",
+    "date_recolte": "2026-05-02",
+    "quantite_kg": 14.9,
+    "type_miel": "acacia",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2137",
+    "date_recolte": "2026-11-12",
+    "quantite_kg": 18.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2138",
+    "date_recolte": "2026-04-17",
+    "quantite_kg": 8.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2138",
+    "date_recolte": "2026-05-06",
+    "quantite_kg": 7.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2139",
+    "date_recolte": "2026-04-27",
+    "quantite_kg": 4.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2139",
+    "date_recolte": "2026-07-12",
+    "quantite_kg": 10.7,
+    "type_miel": "mangrove",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2139",
+    "date_recolte": "2026-11-27",
+    "quantite_kg": 7.1,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2140",
+    "date_recolte": "2026-04-05",
+    "quantite_kg": 4.2,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2140",
+    "date_recolte": "2026-06-10",
+    "quantite_kg": 19.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2141",
+    "date_recolte": "2026-03-07",
+    "quantite_kg": 18.3,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2141",
+    "date_recolte": "2026-06-04",
+    "quantite_kg": 17.6,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2142",
+    "date_recolte": "2026-04-27",
+    "quantite_kg": 7.9,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2142",
+    "date_recolte": "2026-05-22",
+    "quantite_kg": 20.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2142",
+    "date_recolte": "2026-06-01",
+    "quantite_kg": 13.0,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2143",
+    "date_recolte": "2026-03-20",
+    "quantite_kg": 17.8,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2144",
+    "date_recolte": "2026-07-19",
+    "quantite_kg": 10.8,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2145",
+    "date_recolte": "2026-06-25",
+    "quantite_kg": 9.7,
+    "type_miel": "mangrove",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2146",
+    "date_recolte": "2026-06-27",
+    "quantite_kg": 20.6,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2147",
+    "date_recolte": "2026-04-12",
+    "quantite_kg": 18.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2148",
+    "date_recolte": "2026-11-18",
+    "quantite_kg": 15.0,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2149",
+    "date_recolte": "2026-04-21",
+    "quantite_kg": 6.3,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2149",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 7.8,
+    "type_miel": "mangrove",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2149",
+    "date_recolte": "2026-06-03",
+    "quantite_kg": 20.7,
+    "type_miel": "acacia",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2150",
+    "date_recolte": "2026-03-12",
+    "quantite_kg": 12.1,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2150",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 5.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2150",
+    "date_recolte": "2026-11-11",
+    "quantite_kg": 10.0,
+    "type_miel": "acacia",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2151",
+    "date_recolte": "2026-03-03",
+    "quantite_kg": 14.6,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2151",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 7.0,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2152",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 19.3,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2152",
+    "date_recolte": "2026-06-02",
+    "quantite_kg": 12.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2153",
+    "date_recolte": "2026-03-11",
+    "quantite_kg": 8.4,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2153",
+    "date_recolte": "2026-04-26",
+    "quantite_kg": 16.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2153",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 19.2,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2154",
+    "date_recolte": "2026-07-26",
+    "quantite_kg": 12.1,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2154",
+    "date_recolte": "2026-11-21",
+    "quantite_kg": 8.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2155",
+    "date_recolte": "2026-05-27",
+    "quantite_kg": 11.3,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2155",
+    "date_recolte": "2026-07-09",
+    "quantite_kg": 19.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2155",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 15.5,
+    "type_miel": "karité",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2156",
+    "date_recolte": "2026-05-25",
+    "quantite_kg": 18.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2157",
+    "date_recolte": "2026-05-20",
+    "quantite_kg": 17.7,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2157",
+    "date_recolte": "2026-06-01",
+    "quantite_kg": 10.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2157",
+    "date_recolte": "2026-07-23",
+    "quantite_kg": 10.5,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2158",
+    "date_recolte": "2026-11-11",
+    "quantite_kg": 8.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2159",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 15.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2159",
+    "date_recolte": "2026-11-15",
+    "quantite_kg": 6.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2160",
+    "date_recolte": "2026-03-16",
+    "quantite_kg": 19.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2160",
+    "date_recolte": "2026-07-22",
+    "quantite_kg": 13.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2161",
+    "date_recolte": "2026-04-15",
+    "quantite_kg": 13.9,
+    "type_miel": "karité",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2161",
+    "date_recolte": "2026-07-17",
+    "quantite_kg": 9.8,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2162",
+    "date_recolte": "2026-04-16",
+    "quantite_kg": 11.2,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2162",
+    "date_recolte": "2026-05-17",
+    "quantite_kg": 7.3,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2163",
+    "date_recolte": "2026-07-08",
+    "quantite_kg": 8.2,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2163",
+    "date_recolte": "2026-11-06",
+    "quantite_kg": 18.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2164",
+    "date_recolte": "2026-06-03",
+    "quantite_kg": 12.4,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2165",
+    "date_recolte": "2026-04-08",
+    "quantite_kg": 13.3,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2165",
+    "date_recolte": "2026-06-11",
+    "quantite_kg": 19.2,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2166",
+    "date_recolte": "2026-04-07",
+    "quantite_kg": 13.3,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2166",
+    "date_recolte": "2026-05-19",
+    "quantite_kg": 5.5,
+    "type_miel": "manguier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2167",
+    "date_recolte": "2026-11-10",
+    "quantite_kg": 14.5,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2168",
+    "date_recolte": "2026-03-13",
+    "quantite_kg": 11.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2168",
+    "date_recolte": "2026-06-11",
+    "quantite_kg": 11.1,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2168",
+    "date_recolte": "2026-07-10",
+    "quantite_kg": 19.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2169",
+    "date_recolte": "2026-03-26",
+    "quantite_kg": 16.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2169",
+    "date_recolte": "2026-07-17",
+    "quantite_kg": 12.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2170",
+    "date_recolte": "2026-03-19",
+    "quantite_kg": 14.8,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2171",
+    "date_recolte": "2026-05-02",
+    "quantite_kg": 19.1,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2171",
+    "date_recolte": "2026-07-15",
+    "quantite_kg": 16.3,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2171",
+    "date_recolte": "2026-11-15",
+    "quantite_kg": 14.2,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2172",
+    "date_recolte": "2026-06-28",
+    "quantite_kg": 6.2,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2173",
+    "date_recolte": "2026-03-22",
+    "quantite_kg": 8.6,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2173",
+    "date_recolte": "2026-05-12",
+    "quantite_kg": 13.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2174",
+    "date_recolte": "2026-05-11",
+    "quantite_kg": 12.5,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2174",
+    "date_recolte": "2026-11-24",
+    "quantite_kg": 8.4,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2175",
+    "date_recolte": "2026-04-10",
+    "quantite_kg": 6.3,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2175",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 14.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2175",
+    "date_recolte": "2026-11-03",
+    "quantite_kg": 20.2,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2176",
+    "date_recolte": "2026-03-25",
+    "quantite_kg": 4.4,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2176",
+    "date_recolte": "2026-04-15",
+    "quantite_kg": 6.2,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2176",
+    "date_recolte": "2026-05-08",
+    "quantite_kg": 17.8,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2177",
+    "date_recolte": "2026-11-23",
+    "quantite_kg": 6.3,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2178",
+    "date_recolte": "2026-03-13",
+    "quantite_kg": 21.6,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2178",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 6.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2178",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 12.8,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2179",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 21.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2179",
+    "date_recolte": "2026-04-18",
+    "quantite_kg": 20.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2180",
+    "date_recolte": "2026-05-08",
+    "quantite_kg": 21.6,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2180",
+    "date_recolte": "2026-06-14",
+    "quantite_kg": 8.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2181",
+    "date_recolte": "2026-03-04",
+    "quantite_kg": 5.2,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2181",
+    "date_recolte": "2026-11-14",
+    "quantite_kg": 17.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2182",
+    "date_recolte": "2026-03-19",
+    "quantite_kg": 8.1,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2183",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 8.0,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2184",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 18.2,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2184",
+    "date_recolte": "2026-07-20",
+    "quantite_kg": 5.2,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2184",
+    "date_recolte": "2026-11-05",
+    "quantite_kg": 6.1,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2185",
+    "date_recolte": "2026-03-10",
+    "quantite_kg": 7.4,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2185",
+    "date_recolte": "2026-11-05",
+    "quantite_kg": 10.2,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2186",
+    "date_recolte": "2026-04-27",
+    "quantite_kg": 12.1,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2186",
+    "date_recolte": "2026-06-14",
+    "quantite_kg": 10.5,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2187",
+    "date_recolte": "2026-03-16",
+    "quantite_kg": 21.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2187",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 21.7,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2187",
+    "date_recolte": "2026-11-25",
+    "quantite_kg": 7.0,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2188",
+    "date_recolte": "2026-03-21",
+    "quantite_kg": 5.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2188",
+    "date_recolte": "2026-05-10",
+    "quantite_kg": 14.8,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2188",
+    "date_recolte": "2026-11-20",
+    "quantite_kg": 16.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2189",
+    "date_recolte": "2026-03-28",
+    "quantite_kg": 5.8,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2189",
+    "date_recolte": "2026-04-20",
+    "quantite_kg": 8.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2190",
+    "date_recolte": "2026-03-05",
+    "quantite_kg": 14.2,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2190",
+    "date_recolte": "2026-07-11",
+    "quantite_kg": 19.1,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2190",
+    "date_recolte": "2026-11-09",
+    "quantite_kg": 10.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2191",
+    "date_recolte": "2026-06-08",
+    "quantite_kg": 16.3,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2191",
+    "date_recolte": "2026-11-08",
+    "quantite_kg": 5.6,
+    "type_miel": "manguier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2192",
+    "date_recolte": "2026-03-09",
+    "quantite_kg": 15.5,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2192",
+    "date_recolte": "2026-07-04",
+    "quantite_kg": 5.6,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2193",
+    "date_recolte": "2026-04-12",
+    "quantite_kg": 15.0,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2194",
+    "date_recolte": "2026-03-01",
+    "quantite_kg": 18.0,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2194",
+    "date_recolte": "2026-07-01",
+    "quantite_kg": 6.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2194",
+    "date_recolte": "2026-11-26",
+    "quantite_kg": 15.5,
+    "type_miel": "manguier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2195",
+    "date_recolte": "2026-05-17",
+    "quantite_kg": 10.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2195",
+    "date_recolte": "2026-06-12",
+    "quantite_kg": 6.2,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2196",
+    "date_recolte": "2026-07-07",
+    "quantite_kg": 5.0,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2196",
+    "date_recolte": "2026-11-11",
+    "quantite_kg": 12.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2197",
+    "date_recolte": "2026-11-11",
+    "quantite_kg": 12.9,
+    "type_miel": "karité",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2198",
+    "date_recolte": "2026-03-22",
+    "quantite_kg": 20.3,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2198",
+    "date_recolte": "2026-04-05",
+    "quantite_kg": 15.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2198",
+    "date_recolte": "2026-11-22",
+    "quantite_kg": 8.2,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2199",
+    "date_recolte": "2026-03-01",
+    "quantite_kg": 19.4,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2199",
+    "date_recolte": "2026-05-06",
+    "quantite_kg": 7.9,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2199",
+    "date_recolte": "2026-11-11",
+    "quantite_kg": 19.2,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2200",
+    "date_recolte": "2026-05-07",
+    "quantite_kg": 20.1,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2200",
+    "date_recolte": "2026-11-11",
+    "quantite_kg": 12.2,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2201",
+    "date_recolte": "2026-03-07",
+    "quantite_kg": 7.0,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2201",
+    "date_recolte": "2026-04-03",
+    "quantite_kg": 10.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2201",
+    "date_recolte": "2026-11-18",
+    "quantite_kg": 6.9,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2202",
+    "date_recolte": "2026-06-10",
+    "quantite_kg": 18.4,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2203",
+    "date_recolte": "2026-06-12",
+    "quantite_kg": 17.6,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2203",
+    "date_recolte": "2026-11-24",
+    "quantite_kg": 5.2,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2204",
+    "date_recolte": "2026-07-10",
+    "quantite_kg": 5.0,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2204",
+    "date_recolte": "2026-11-06",
+    "quantite_kg": 21.1,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2205",
+    "date_recolte": "2026-03-02",
+    "quantite_kg": 8.0,
+    "type_miel": "manguier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2205",
+    "date_recolte": "2026-07-24",
+    "quantite_kg": 16.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2206",
+    "date_recolte": "2026-07-10",
+    "quantite_kg": 19.0,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2207",
+    "date_recolte": "2026-03-11",
+    "quantite_kg": 15.9,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2207",
+    "date_recolte": "2026-06-02",
+    "quantite_kg": 12.9,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2207",
+    "date_recolte": "2026-07-27",
+    "quantite_kg": 12.6,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2208",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 9.7,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2208",
+    "date_recolte": "2026-07-12",
+    "quantite_kg": 8.0,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2209",
+    "date_recolte": "2026-04-21",
+    "quantite_kg": 4.1,
+    "type_miel": "karité",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2209",
+    "date_recolte": "2026-06-05",
+    "quantite_kg": 16.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2209",
+    "date_recolte": "2026-07-04",
+    "quantite_kg": 19.2,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2210",
+    "date_recolte": "2026-03-05",
+    "quantite_kg": 9.5,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2210",
+    "date_recolte": "2026-05-23",
+    "quantite_kg": 4.5,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2210",
+    "date_recolte": "2026-11-05",
+    "quantite_kg": 5.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2211",
+    "date_recolte": "2026-03-10",
+    "quantite_kg": 21.6,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2211",
+    "date_recolte": "2026-06-28",
+    "quantite_kg": 13.0,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2212",
+    "date_recolte": "2026-05-21",
+    "quantite_kg": 10.3,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2212",
+    "date_recolte": "2026-06-03",
+    "quantite_kg": 18.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2213",
+    "date_recolte": "2026-03-27",
+    "quantite_kg": 6.2,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2213",
+    "date_recolte": "2026-06-23",
+    "quantite_kg": 5.5,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2214",
+    "date_recolte": "2026-04-20",
+    "quantite_kg": 19.4,
+    "type_miel": "karité",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2214",
+    "date_recolte": "2026-05-24",
+    "quantite_kg": 14.7,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2215",
+    "date_recolte": "2026-03-13",
+    "quantite_kg": 7.8,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2215",
+    "date_recolte": "2026-04-08",
+    "quantite_kg": 8.4,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2216",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 12.4,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2216",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 15.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2217",
+    "date_recolte": "2026-07-15",
+    "quantite_kg": 19.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2218",
+    "date_recolte": "2026-07-10",
+    "quantite_kg": 8.2,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2218",
+    "date_recolte": "2026-11-05",
+    "quantite_kg": 21.5,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2219",
+    "date_recolte": "2026-03-03",
+    "quantite_kg": 20.3,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2219",
+    "date_recolte": "2026-06-28",
+    "quantite_kg": 17.0,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2220",
+    "date_recolte": "2026-03-14",
+    "quantite_kg": 13.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2220",
+    "date_recolte": "2026-11-12",
+    "quantite_kg": 21.8,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2221",
+    "date_recolte": "2026-03-15",
+    "quantite_kg": 4.1,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2222",
+    "date_recolte": "2026-04-07",
+    "quantite_kg": 13.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2223",
+    "date_recolte": "2026-03-24",
+    "quantite_kg": 4.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2223",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 20.6,
+    "type_miel": "manguier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2223",
+    "date_recolte": "2026-07-11",
+    "quantite_kg": 21.4,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2224",
+    "date_recolte": "2026-04-04",
+    "quantite_kg": 21.7,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2224",
+    "date_recolte": "2026-11-17",
+    "quantite_kg": 15.6,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2225",
+    "date_recolte": "2026-04-07",
+    "quantite_kg": 18.0,
+    "type_miel": "manguier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2226",
+    "date_recolte": "2026-06-11",
+    "quantite_kg": 4.2,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2226",
+    "date_recolte": "2026-07-19",
+    "quantite_kg": 18.3,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2227",
+    "date_recolte": "2026-03-02",
+    "quantite_kg": 12.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2227",
+    "date_recolte": "2026-04-20",
+    "quantite_kg": 9.8,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2227",
+    "date_recolte": "2026-07-24",
+    "quantite_kg": 8.2,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2228",
+    "date_recolte": "2026-03-12",
+    "quantite_kg": 20.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2228",
+    "date_recolte": "2026-05-11",
+    "quantite_kg": 7.4,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2229",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 18.0,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2229",
+    "date_recolte": "2026-07-06",
+    "quantite_kg": 8.7,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2229",
+    "date_recolte": "2026-11-25",
+    "quantite_kg": 9.6,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2230",
+    "date_recolte": "2026-04-16",
+    "quantite_kg": 6.4,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2230",
+    "date_recolte": "2026-06-14",
+    "quantite_kg": 7.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2230",
+    "date_recolte": "2026-11-23",
+    "quantite_kg": 19.7,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2231",
+    "date_recolte": "2026-03-17",
+    "quantite_kg": 12.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2231",
+    "date_recolte": "2026-11-28",
+    "quantite_kg": 8.9,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2232",
+    "date_recolte": "2026-04-05",
+    "quantite_kg": 21.0,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2232",
+    "date_recolte": "2026-06-28",
+    "quantite_kg": 8.8,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2233",
+    "date_recolte": "2026-06-03",
+    "quantite_kg": 6.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2234",
+    "date_recolte": "2026-03-27",
+    "quantite_kg": 21.8,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2234",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 17.5,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2234",
+    "date_recolte": "2026-06-10",
+    "quantite_kg": 13.7,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2235",
+    "date_recolte": "2026-03-05",
+    "quantite_kg": 15.1,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2235",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 12.3,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2235",
+    "date_recolte": "2026-06-19",
+    "quantite_kg": 9.2,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2236",
+    "date_recolte": "2026-04-10",
+    "quantite_kg": 14.8,
+    "type_miel": "manguier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2237",
+    "date_recolte": "2026-07-19",
+    "quantite_kg": 17.8,
+    "type_miel": "manguier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2238",
+    "date_recolte": "2026-03-08",
+    "quantite_kg": 7.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2238",
+    "date_recolte": "2026-05-07",
+    "quantite_kg": 11.3,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2238",
+    "date_recolte": "2026-06-18",
+    "quantite_kg": 16.6,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2239",
+    "date_recolte": "2026-03-15",
+    "quantite_kg": 15.2,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2239",
+    "date_recolte": "2026-04-26",
+    "quantite_kg": 14.2,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2239",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 7.9,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2240",
+    "date_recolte": "2026-03-24",
+    "quantite_kg": 21.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2240",
+    "date_recolte": "2026-04-08",
+    "quantite_kg": 21.3,
+    "type_miel": "manguier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2240",
+    "date_recolte": "2026-07-03",
+    "quantite_kg": 12.4,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2241",
+    "date_recolte": "2026-05-10",
+    "quantite_kg": 11.0,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2242",
+    "date_recolte": "2026-03-02",
+    "quantite_kg": 21.2,
+    "type_miel": "anacardier",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2242",
+    "date_recolte": "2026-05-19",
+    "quantite_kg": 12.5,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2243",
+    "date_recolte": "2026-04-19",
+    "quantite_kg": 15.6,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2243",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 15.7,
+    "type_miel": "karité",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2243",
+    "date_recolte": "2026-06-01",
+    "quantite_kg": 18.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2244",
+    "date_recolte": "2026-03-04",
+    "quantite_kg": 8.8,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2245",
+    "date_recolte": "2026-05-22",
+    "quantite_kg": 14.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2245",
+    "date_recolte": "2026-11-22",
+    "quantite_kg": 14.7,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2246",
+    "date_recolte": "2026-07-10",
+    "quantite_kg": 13.6,
+    "type_miel": "karité",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2247",
+    "date_recolte": "2026-07-07",
+    "quantite_kg": 18.3,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2248",
+    "date_recolte": "2026-11-04",
+    "quantite_kg": 10.9,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2249",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 4.5,
+    "type_miel": "anacardier",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2249",
+    "date_recolte": "2026-05-07",
+    "quantite_kg": 6.1,
+    "type_miel": "manguier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2249",
+    "date_recolte": "2026-06-26",
+    "quantite_kg": 17.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2250",
+    "date_recolte": "2026-04-21",
+    "quantite_kg": 6.6,
+    "type_miel": "anacardier",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2251",
+    "date_recolte": "2026-04-02",
+    "quantite_kg": 14.4,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2251",
+    "date_recolte": "2026-06-12",
+    "quantite_kg": 11.3,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2252",
+    "date_recolte": "2026-03-10",
+    "quantite_kg": 5.4,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2253",
+    "date_recolte": "2026-04-03",
+    "quantite_kg": 20.9,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2253",
+    "date_recolte": "2026-05-03",
+    "quantite_kg": 16.3,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2254",
+    "date_recolte": "2026-06-22",
+    "quantite_kg": 12.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2255",
+    "date_recolte": "2026-03-01",
+    "quantite_kg": 7.1,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2255",
+    "date_recolte": "2026-06-12",
+    "quantite_kg": 8.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2256",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 16.0,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2256",
+    "date_recolte": "2026-06-05",
+    "quantite_kg": 12.7,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2256",
+    "date_recolte": "2026-07-14",
+    "quantite_kg": 9.1,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2257",
+    "date_recolte": "2026-05-10",
+    "quantite_kg": 12.4,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2257",
+    "date_recolte": "2026-06-03",
+    "quantite_kg": 7.7,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2257",
+    "date_recolte": "2026-11-23",
+    "quantite_kg": 15.8,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2258",
+    "date_recolte": "2026-05-01",
+    "quantite_kg": 5.7,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2258",
+    "date_recolte": "2026-06-21",
+    "quantite_kg": 12.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2259",
+    "date_recolte": "2026-06-22",
+    "quantite_kg": 13.1,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2259",
+    "date_recolte": "2026-11-10",
+    "quantite_kg": 10.3,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2260",
+    "date_recolte": "2026-06-27",
+    "quantite_kg": 17.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2260",
+    "date_recolte": "2026-11-17",
+    "quantite_kg": 17.7,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2261",
+    "date_recolte": "2026-03-13",
+    "quantite_kg": 9.0,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2261",
+    "date_recolte": "2026-11-05",
+    "quantite_kg": 8.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2262",
+    "date_recolte": "2026-03-10",
+    "quantite_kg": 11.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2262",
+    "date_recolte": "2026-04-17",
+    "quantite_kg": 7.1,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2262",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 17.2,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2263",
+    "date_recolte": "2026-05-18",
+    "quantite_kg": 4.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2263",
+    "date_recolte": "2026-11-19",
+    "quantite_kg": 19.4,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2264",
+    "date_recolte": "2026-06-08",
+    "quantite_kg": 7.5,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2264",
+    "date_recolte": "2026-11-18",
+    "quantite_kg": 13.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2265",
+    "date_recolte": "2026-04-17",
+    "quantite_kg": 11.5,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2265",
+    "date_recolte": "2026-05-08",
+    "quantite_kg": 20.9,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2266",
+    "date_recolte": "2026-06-11",
+    "quantite_kg": 15.8,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2266",
+    "date_recolte": "2026-11-27",
+    "quantite_kg": 12.1,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2267",
+    "date_recolte": "2026-03-03",
+    "quantite_kg": 6.9,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2267",
+    "date_recolte": "2026-07-18",
+    "quantite_kg": 4.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2268",
+    "date_recolte": "2026-03-27",
+    "quantite_kg": 21.8,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2268",
+    "date_recolte": "2026-04-17",
+    "quantite_kg": 13.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2268",
+    "date_recolte": "2026-11-24",
+    "quantite_kg": 14.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2269",
+    "date_recolte": "2026-07-04",
+    "quantite_kg": 4.5,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2269",
+    "date_recolte": "2026-11-01",
+    "quantite_kg": 20.4,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2270",
+    "date_recolte": "2026-03-01",
+    "quantite_kg": 10.6,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2270",
+    "date_recolte": "2026-06-05",
+    "quantite_kg": 17.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2270",
+    "date_recolte": "2026-11-01",
+    "quantite_kg": 6.8,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2271",
+    "date_recolte": "2026-06-06",
+    "quantite_kg": 4.3,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2272",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 4.0,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2272",
+    "date_recolte": "2026-07-25",
+    "quantite_kg": 9.9,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2272",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 16.1,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2273",
+    "date_recolte": "2026-05-22",
+    "quantite_kg": 16.2,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2273",
+    "date_recolte": "2026-06-08",
+    "quantite_kg": 6.1,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2273",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 7.8,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2274",
+    "date_recolte": "2026-06-16",
+    "quantite_kg": 4.8,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2274",
+    "date_recolte": "2026-11-04",
+    "quantite_kg": 9.0,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2275",
+    "date_recolte": "2026-11-07",
+    "quantite_kg": 14.4,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2276",
+    "date_recolte": "2026-05-03",
+    "quantite_kg": 18.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2277",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 10.7,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2277",
+    "date_recolte": "2026-06-04",
+    "quantite_kg": 13.9,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2278",
+    "date_recolte": "2026-06-12",
+    "quantite_kg": 15.4,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2279",
+    "date_recolte": "2026-07-27",
+    "quantite_kg": 5.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2280",
+    "date_recolte": "2026-07-20",
+    "quantite_kg": 20.7,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2281",
+    "date_recolte": "2026-06-26",
+    "quantite_kg": 6.6,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2282",
+    "date_recolte": "2026-04-19",
+    "quantite_kg": 17.0,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2282",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 11.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2282",
+    "date_recolte": "2026-11-13",
+    "quantite_kg": 10.5,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2283",
+    "date_recolte": "2026-03-16",
+    "quantite_kg": 14.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2283",
+    "date_recolte": "2026-04-20",
+    "quantite_kg": 10.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2283",
+    "date_recolte": "2026-05-16",
+    "quantite_kg": 7.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2284",
+    "date_recolte": "2026-06-21",
+    "quantite_kg": 7.8,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2284",
+    "date_recolte": "2026-07-26",
+    "quantite_kg": 19.1,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2284",
+    "date_recolte": "2026-11-17",
+    "quantite_kg": 11.9,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2285",
+    "date_recolte": "2026-03-28",
+    "quantite_kg": 14.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2285",
+    "date_recolte": "2026-06-28",
+    "quantite_kg": 5.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2286",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 10.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2286",
+    "date_recolte": "2026-05-03",
+    "quantite_kg": 14.6,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2286",
+    "date_recolte": "2026-06-26",
+    "quantite_kg": 9.2,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2287",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 10.7,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2288",
+    "date_recolte": "2026-03-08",
+    "quantite_kg": 15.8,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2288",
+    "date_recolte": "2026-04-17",
+    "quantite_kg": 19.2,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2289",
+    "date_recolte": "2026-05-27",
+    "quantite_kg": 5.6,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2289",
+    "date_recolte": "2026-07-13",
+    "quantite_kg": 14.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2290",
+    "date_recolte": "2026-04-21",
+    "quantite_kg": 14.3,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2290",
+    "date_recolte": "2026-06-17",
+    "quantite_kg": 20.4,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2291",
+    "date_recolte": "2026-06-04",
+    "quantite_kg": 18.9,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2291",
+    "date_recolte": "2026-11-25",
+    "quantite_kg": 17.6,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2292",
+    "date_recolte": "2026-03-28",
+    "quantite_kg": 12.7,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2292",
+    "date_recolte": "2026-05-10",
+    "quantite_kg": 12.5,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2292",
+    "date_recolte": "2026-06-22",
+    "quantite_kg": 20.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2293",
+    "date_recolte": "2026-04-25",
+    "quantite_kg": 12.7,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2294",
+    "date_recolte": "2026-05-23",
+    "quantite_kg": 14.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2295",
+    "date_recolte": "2026-04-25",
+    "quantite_kg": 20.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2295",
+    "date_recolte": "2026-06-28",
+    "quantite_kg": 17.1,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2296",
+    "date_recolte": "2026-04-20",
+    "quantite_kg": 4.7,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2296",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 9.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2297",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 8.6,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2297",
+    "date_recolte": "2026-11-20",
+    "quantite_kg": 21.2,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2298",
+    "date_recolte": "2026-05-20",
+    "quantite_kg": 21.9,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2298",
+    "date_recolte": "2026-07-22",
+    "quantite_kg": 21.1,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2299",
+    "date_recolte": "2026-05-11",
+    "quantite_kg": 15.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2299",
+    "date_recolte": "2026-06-04",
+    "quantite_kg": 18.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2300",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 17.7,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2300",
+    "date_recolte": "2026-05-26",
+    "quantite_kg": 10.8,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2301",
+    "date_recolte": "2026-03-16",
+    "quantite_kg": 12.6,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2301",
+    "date_recolte": "2026-04-26",
+    "quantite_kg": 20.9,
+    "type_miel": "eucalyptus",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2302",
+    "date_recolte": "2026-05-04",
+    "quantite_kg": 16.0,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2303",
+    "date_recolte": "2026-05-03",
+    "quantite_kg": 17.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2304",
+    "date_recolte": "2026-04-07",
+    "quantite_kg": 18.2,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2304",
+    "date_recolte": "2026-05-06",
+    "quantite_kg": 14.0,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2305",
+    "date_recolte": "2026-06-04",
+    "quantite_kg": 15.1,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2305",
+    "date_recolte": "2026-11-03",
+    "quantite_kg": 14.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2306",
+    "date_recolte": "2026-03-19",
+    "quantite_kg": 11.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2306",
+    "date_recolte": "2026-04-18",
+    "quantite_kg": 16.5,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2307",
+    "date_recolte": "2026-06-14",
+    "quantite_kg": 4.6,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2307",
+    "date_recolte": "2026-07-14",
+    "quantite_kg": 16.8,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2307",
+    "date_recolte": "2026-11-15",
+    "quantite_kg": 17.2,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2308",
+    "date_recolte": "2026-03-22",
+    "quantite_kg": 12.8,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2308",
+    "date_recolte": "2026-11-09",
+    "quantite_kg": 4.8,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2309",
+    "date_recolte": "2026-04-02",
+    "quantite_kg": 21.1,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2309",
+    "date_recolte": "2026-06-27",
+    "quantite_kg": 6.6,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2310",
+    "date_recolte": "2026-11-10",
+    "quantite_kg": 18.0,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2311",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 20.8,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2311",
+    "date_recolte": "2026-07-23",
+    "quantite_kg": 15.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2312",
+    "date_recolte": "2026-07-18",
+    "quantite_kg": 15.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2312",
+    "date_recolte": "2026-11-10",
+    "quantite_kg": 17.8,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2313",
+    "date_recolte": "2026-06-13",
+    "quantite_kg": 6.2,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2313",
+    "date_recolte": "2026-07-13",
+    "quantite_kg": 16.8,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2313",
+    "date_recolte": "2026-11-21",
+    "quantite_kg": 14.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2314",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 7.3,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2314",
+    "date_recolte": "2026-04-02",
+    "quantite_kg": 15.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2314",
+    "date_recolte": "2026-11-04",
+    "quantite_kg": 7.4,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2315",
+    "date_recolte": "2026-03-15",
+    "quantite_kg": 8.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2315",
+    "date_recolte": "2026-05-25",
+    "quantite_kg": 20.7,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2316",
+    "date_recolte": "2026-03-11",
+    "quantite_kg": 4.7,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2316",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 14.8,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2316",
+    "date_recolte": "2026-07-28",
+    "quantite_kg": 12.4,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2317",
+    "date_recolte": "2026-05-02",
+    "quantite_kg": 11.4,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2317",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 12.8,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2317",
+    "date_recolte": "2026-07-08",
+    "quantite_kg": 6.6,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2318",
+    "date_recolte": "2026-03-03",
+    "quantite_kg": 14.6,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2318",
+    "date_recolte": "2026-04-22",
+    "quantite_kg": 19.9,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2318",
+    "date_recolte": "2026-11-05",
+    "quantite_kg": 8.6,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2319",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 8.2,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2319",
+    "date_recolte": "2026-06-27",
+    "quantite_kg": 8.0,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2319",
+    "date_recolte": "2026-07-02",
+    "quantite_kg": 13.6,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2320",
+    "date_recolte": "2026-03-28",
+    "quantite_kg": 13.4,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2320",
+    "date_recolte": "2026-07-04",
+    "quantite_kg": 18.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2321",
+    "date_recolte": "2026-06-14",
+    "quantite_kg": 17.4,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2321",
+    "date_recolte": "2026-07-26",
+    "quantite_kg": 10.7,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2322",
+    "date_recolte": "2026-04-05",
+    "quantite_kg": 12.9,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2322",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 17.4,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2323",
+    "date_recolte": "2026-04-22",
+    "quantite_kg": 15.1,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2323",
+    "date_recolte": "2026-07-27",
+    "quantite_kg": 11.1,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2324",
+    "date_recolte": "2026-03-14",
+    "quantite_kg": 9.4,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2325",
+    "date_recolte": "2026-04-25",
+    "quantite_kg": 15.7,
+    "type_miel": "forêt",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2325",
+    "date_recolte": "2026-11-28",
+    "quantite_kg": 17.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2326",
+    "date_recolte": "2026-07-14",
+    "quantite_kg": 12.9,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2326",
+    "date_recolte": "2026-11-14",
+    "quantite_kg": 13.5,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2327",
+    "date_recolte": "2026-04-24",
+    "quantite_kg": 6.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2327",
+    "date_recolte": "2026-05-10",
+    "quantite_kg": 7.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2328",
+    "date_recolte": "2026-04-13",
+    "quantite_kg": 9.2,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2329",
+    "date_recolte": "2026-04-08",
+    "quantite_kg": 7.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2329",
+    "date_recolte": "2026-06-21",
+    "quantite_kg": 17.9,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2330",
+    "date_recolte": "2026-03-06",
+    "quantite_kg": 21.5,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2330",
+    "date_recolte": "2026-04-18",
+    "quantite_kg": 8.7,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2330",
+    "date_recolte": "2026-11-07",
+    "quantite_kg": 15.8,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2331",
+    "date_recolte": "2026-03-05",
+    "quantite_kg": 15.8,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2331",
+    "date_recolte": "2026-05-13",
+    "quantite_kg": 5.1,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2331",
+    "date_recolte": "2026-11-02",
+    "quantite_kg": 8.3,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2332",
+    "date_recolte": "2026-04-12",
+    "quantite_kg": 21.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2332",
+    "date_recolte": "2026-05-28",
+    "quantite_kg": 11.0,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2333",
+    "date_recolte": "2026-05-27",
+    "quantite_kg": 18.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2333",
+    "date_recolte": "2026-11-07",
+    "quantite_kg": 4.7,
+    "type_miel": "eucalyptus",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2334",
+    "date_recolte": "2026-03-12",
+    "quantite_kg": 15.3,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2334",
+    "date_recolte": "2026-05-07",
+    "quantite_kg": 13.0,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2334",
+    "date_recolte": "2026-07-07",
+    "quantite_kg": 13.8,
+    "type_miel": "eucalyptus",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2335",
+    "date_recolte": "2026-03-10",
+    "quantite_kg": 8.9,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2335",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 16.1,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2335",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 8.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2336",
+    "date_recolte": "2026-06-05",
+    "quantite_kg": 20.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2337",
+    "date_recolte": "2026-03-20",
+    "quantite_kg": 9.8,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2337",
+    "date_recolte": "2026-04-18",
+    "quantite_kg": 7.1,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2337",
+    "date_recolte": "2026-07-08",
+    "quantite_kg": 10.5,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2338",
+    "date_recolte": "2026-03-11",
+    "quantite_kg": 10.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2338",
+    "date_recolte": "2026-11-22",
+    "quantite_kg": 19.0,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2339",
+    "date_recolte": "2026-03-20",
+    "quantite_kg": 17.3,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2339",
+    "date_recolte": "2026-07-01",
+    "quantite_kg": 18.9,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2340",
+    "date_recolte": "2026-03-24",
+    "quantite_kg": 19.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2340",
+    "date_recolte": "2026-04-05",
+    "quantite_kg": 8.3,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2340",
+    "date_recolte": "2026-11-21",
+    "quantite_kg": 15.6,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2341",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 17.5,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2341",
+    "date_recolte": "2026-07-15",
+    "quantite_kg": 9.1,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2341",
+    "date_recolte": "2026-11-12",
+    "quantite_kg": 15.5,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2342",
+    "date_recolte": "2026-11-13",
+    "quantite_kg": 9.6,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2343",
+    "date_recolte": "2026-03-14",
+    "quantite_kg": 5.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2343",
+    "date_recolte": "2026-06-15",
+    "quantite_kg": 21.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2344",
+    "date_recolte": "2026-04-06",
+    "quantite_kg": 18.7,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2344",
+    "date_recolte": "2026-11-15",
+    "quantite_kg": 4.2,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2345",
+    "date_recolte": "2026-06-22",
+    "quantite_kg": 5.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2345",
+    "date_recolte": "2026-07-03",
+    "quantite_kg": 15.0,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2346",
+    "date_recolte": "2026-03-06",
+    "quantite_kg": 13.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2346",
+    "date_recolte": "2026-05-22",
+    "quantite_kg": 10.2,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2347",
+    "date_recolte": "2026-05-25",
+    "quantite_kg": 21.1,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2348",
+    "date_recolte": "2026-03-04",
+    "quantite_kg": 10.5,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2349",
+    "date_recolte": "2026-03-04",
+    "quantite_kg": 11.5,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2349",
+    "date_recolte": "2026-04-25",
+    "quantite_kg": 16.3,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2349",
+    "date_recolte": "2026-06-07",
+    "quantite_kg": 12.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2350",
+    "date_recolte": "2026-05-16",
+    "quantite_kg": 5.8,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2350",
+    "date_recolte": "2026-06-25",
+    "quantite_kg": 12.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2351",
+    "date_recolte": "2026-05-24",
+    "quantite_kg": 16.8,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2351",
+    "date_recolte": "2026-06-07",
+    "quantite_kg": 5.9,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2352",
+    "date_recolte": "2026-04-14",
+    "quantite_kg": 15.2,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2352",
+    "date_recolte": "2026-06-04",
+    "quantite_kg": 17.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2353",
+    "date_recolte": "2026-03-02",
+    "quantite_kg": 21.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2353",
+    "date_recolte": "2026-06-10",
+    "quantite_kg": 13.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2354",
+    "date_recolte": "2026-03-08",
+    "quantite_kg": 18.2,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2354",
+    "date_recolte": "2026-05-16",
+    "quantite_kg": 18.3,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2354",
+    "date_recolte": "2026-07-06",
+    "quantite_kg": 6.7,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2355",
+    "date_recolte": "2026-06-20",
+    "quantite_kg": 20.0,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2356",
+    "date_recolte": "2026-04-20",
+    "quantite_kg": 12.0,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2356",
+    "date_recolte": "2026-05-07",
+    "quantite_kg": 5.1,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2357",
+    "date_recolte": "2026-04-28",
+    "quantite_kg": 5.6,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2357",
+    "date_recolte": "2026-05-20",
+    "quantite_kg": 15.4,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2357",
+    "date_recolte": "2026-07-24",
+    "quantite_kg": 10.8,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2358",
+    "date_recolte": "2026-03-16",
+    "quantite_kg": 11.3,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2358",
+    "date_recolte": "2026-04-12",
+    "quantite_kg": 15.4,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2359",
+    "date_recolte": "2026-03-20",
+    "quantite_kg": 5.9,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2359",
+    "date_recolte": "2026-06-08",
+    "quantite_kg": 11.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2360",
+    "date_recolte": "2026-06-08",
+    "quantite_kg": 11.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2360",
+    "date_recolte": "2026-07-21",
+    "quantite_kg": 19.2,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2360",
+    "date_recolte": "2026-11-22",
+    "quantite_kg": 16.3,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2361",
+    "date_recolte": "2026-04-03",
+    "quantite_kg": 8.4,
+    "type_miel": "eucalyptus",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2361",
+    "date_recolte": "2026-07-15",
+    "quantite_kg": 11.1,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2362",
+    "date_recolte": "2026-04-18",
+    "quantite_kg": 17.7,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2362",
+    "date_recolte": "2026-11-17",
+    "quantite_kg": 19.4,
+    "type_miel": "eucalyptus",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2363",
+    "date_recolte": "2026-03-28",
+    "quantite_kg": 5.4,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2363",
+    "date_recolte": "2026-07-06",
+    "quantite_kg": 7.7,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2364",
+    "date_recolte": "2026-03-18",
+    "quantite_kg": 7.6,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2364",
+    "date_recolte": "2026-11-05",
+    "quantite_kg": 13.2,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2365",
+    "date_recolte": "2026-03-10",
+    "quantite_kg": 12.8,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2365",
+    "date_recolte": "2026-11-15",
+    "quantite_kg": 8.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2366",
+    "date_recolte": "2026-03-25",
+    "quantite_kg": 16.3,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2366",
+    "date_recolte": "2026-05-04",
+    "quantite_kg": 10.7,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2366",
+    "date_recolte": "2026-11-25",
+    "quantite_kg": 15.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2367",
+    "date_recolte": "2026-04-17",
+    "quantite_kg": 12.0,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2367",
+    "date_recolte": "2026-06-16",
+    "quantite_kg": 11.7,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2367",
+    "date_recolte": "2026-11-15",
+    "quantite_kg": 9.1,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2368",
+    "date_recolte": "2026-03-24",
+    "quantite_kg": 17.9,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2368",
+    "date_recolte": "2026-05-06",
+    "quantite_kg": 7.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2369",
+    "date_recolte": "2026-03-11",
+    "quantite_kg": 13.7,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2369",
+    "date_recolte": "2026-06-08",
+    "quantite_kg": 4.6,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2370",
+    "date_recolte": "2026-04-02",
+    "quantite_kg": 4.6,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2370",
+    "date_recolte": "2026-05-13",
+    "quantite_kg": 13.0,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2370",
+    "date_recolte": "2026-06-23",
+    "quantite_kg": 20.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2371",
+    "date_recolte": "2026-03-19",
+    "quantite_kg": 12.9,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2372",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 5.1,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2372",
+    "date_recolte": "2026-05-03",
+    "quantite_kg": 5.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2372",
+    "date_recolte": "2026-07-22",
+    "quantite_kg": 13.5,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2373",
+    "date_recolte": "2026-05-21",
+    "quantite_kg": 20.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2373",
+    "date_recolte": "2026-11-24",
+    "quantite_kg": 17.1,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2374",
+    "date_recolte": "2026-04-11",
+    "quantite_kg": 15.2,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2374",
+    "date_recolte": "2026-05-27",
+    "quantite_kg": 9.1,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2374",
+    "date_recolte": "2026-07-15",
+    "quantite_kg": 14.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2375",
+    "date_recolte": "2026-03-22",
+    "quantite_kg": 16.2,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2375",
+    "date_recolte": "2026-07-25",
+    "quantite_kg": 5.8,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2376",
+    "date_recolte": "2026-04-09",
+    "quantite_kg": 4.0,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2376",
+    "date_recolte": "2026-07-25",
+    "quantite_kg": 19.7,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2377",
+    "date_recolte": "2026-04-25",
+    "quantite_kg": 17.5,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2377",
+    "date_recolte": "2026-07-22",
+    "quantite_kg": 9.7,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2378",
+    "date_recolte": "2026-05-18",
+    "quantite_kg": 12.0,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2379",
+    "date_recolte": "2026-05-21",
+    "quantite_kg": 17.5,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2380",
+    "date_recolte": "2026-06-05",
+    "quantite_kg": 4.2,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2380",
+    "date_recolte": "2026-11-18",
+    "quantite_kg": 18.5,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2381",
+    "date_recolte": "2026-04-22",
+    "quantite_kg": 4.7,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2381",
+    "date_recolte": "2026-06-07",
+    "quantite_kg": 20.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2381",
+    "date_recolte": "2026-07-04",
+    "quantite_kg": 18.3,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2382",
+    "date_recolte": "2026-05-25",
+    "quantite_kg": 9.3,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2382",
+    "date_recolte": "2026-11-06",
+    "quantite_kg": 17.7,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2383",
+    "date_recolte": "2026-04-14",
+    "quantite_kg": 11.6,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2384",
+    "date_recolte": "2026-04-19",
+    "quantite_kg": 15.9,
+    "type_miel": "toutes fleurs",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2384",
+    "date_recolte": "2026-07-09",
+    "quantite_kg": 8.2,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2385",
+    "date_recolte": "2026-06-01",
+    "quantite_kg": 8.5,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2385",
+    "date_recolte": "2026-07-16",
+    "quantite_kg": 4.3,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2386",
+    "date_recolte": "2026-06-09",
+    "quantite_kg": 6.0,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2386",
+    "date_recolte": "2026-07-03",
+    "quantite_kg": 16.8,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2387",
+    "date_recolte": "2026-04-02",
+    "quantite_kg": 18.2,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2387",
+    "date_recolte": "2026-05-15",
+    "quantite_kg": 21.3,
+    "type_miel": "forêt",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2388",
+    "date_recolte": "2026-03-02",
+    "quantite_kg": 8.6,
+    "type_miel": "café",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2388",
+    "date_recolte": "2026-11-26",
+    "quantite_kg": 12.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2389",
+    "date_recolte": "2026-06-18",
+    "quantite_kg": 5.4,
+    "type_miel": "toutes fleurs",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2389",
+    "date_recolte": "2026-11-01",
+    "quantite_kg": 4.2,
+    "type_miel": "forêt",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2390",
+    "date_recolte": "2026-05-14",
+    "quantite_kg": 21.1,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2391",
+    "date_recolte": "2026-03-02",
+    "quantite_kg": 5.2,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2391",
+    "date_recolte": "2026-05-23",
+    "quantite_kg": 5.7,
+    "type_miel": "forêt",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2392",
+    "date_recolte": "2026-05-11",
+    "quantite_kg": 8.5,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2393",
+    "date_recolte": "2026-03-02",
+    "quantite_kg": 5.7,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2393",
+    "date_recolte": "2026-05-19",
+    "quantite_kg": 14.8,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2394",
+    "date_recolte": "2026-03-15",
+    "quantite_kg": 20.6,
+    "type_miel": "café",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2394",
+    "date_recolte": "2026-04-16",
+    "quantite_kg": 13.2,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2395",
+    "date_recolte": "2026-03-05",
+    "quantite_kg": 21.6,
+    "type_miel": "café",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2395",
+    "date_recolte": "2026-07-16",
+    "quantite_kg": 11.0,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2395",
+    "date_recolte": "2026-11-01",
+    "quantite_kg": 9.5,
+    "type_miel": "forêt",
+    "qualite": "C"
+  },
+  {
+    "ruche_code": "RU-2396",
+    "date_recolte": "2026-11-27",
+    "quantite_kg": 12.6,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2397",
+    "date_recolte": "2026-03-02",
+    "quantite_kg": 8.7,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2397",
+    "date_recolte": "2026-07-09",
+    "quantite_kg": 19.1,
+    "type_miel": "toutes fleurs",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2398",
+    "date_recolte": "2026-06-10",
+    "quantite_kg": 18.3,
+    "type_miel": "eucalyptus",
+    "qualite": "A"
+  },
+  {
+    "ruche_code": "RU-2399",
+    "date_recolte": "2026-03-11",
+    "quantite_kg": 12.4,
+    "type_miel": "eucalyptus",
+    "qualite": "B"
+  },
+  {
+    "ruche_code": "RU-2400",
+    "date_recolte": "2026-06-14",
+    "quantite_kg": 16.1,
+    "type_miel": "café",
+    "qualite": "B"
+  }
+]

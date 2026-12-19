@@ -1,0 +1,8 @@
+# Les scripts shell lus par les conteneurs Linux doivent garder des fins de ligne LF
+*.sh text eol=lf
+*.sql text eol=lf
+
+# Fichiers binaires : jamais de conversion des fins de ligne
+*.pdf binary
+*.png binary
+*.pptx binary

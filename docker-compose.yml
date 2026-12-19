@@ -1,4 +1,3 @@
-
 services:
   mongodb:
     image: mongo:7
@@ -8,6 +7,11 @@ services:
       - "127.0.0.1:27017:27017"
     volumes:
       - mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
 
   redis:
     image: redis:7-alpine
@@ -17,7 +21,77 @@ services:
       - "127.0.0.1:6379:6379"
     volumes:
       - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  # Référentiel relationnel (source de vérité) - port 5433 sur la machine
+  # (5432 est déjà pris par un PostgreSQL installé sous Windows)
+  postgres:
+    image: postgis/postgis:16-3.4
+    container_name: queenbee-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: queenbee
+      POSTGRES_USER: ${POSTGRES_USER:?définir POSTGRES_USER dans .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD dans .env}
+      API_DB_PASSWORD: ${API_DB_PASSWORD:?définir API_DB_PASSWORD dans .env}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./postgres/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d queenbee"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # API de contrôle : seul point d'entrée des données vers les trois bases
+  api:
+    build: ./api
+    container_name: queenbee-api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      mongodb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      # Format clé=valeur (et non URL) : un « @ » ou « / » dans le mot de passe casserait l'URL
+      PG_DSN: host=postgres port=5432 dbname=queenbee user=queenbee_api password=${API_DB_PASSWORD}
+      MONGO_URI: mongodb://mongodb:27017
+      MONGO_DB: queenbee
+      REDIS_URL: redis://redis:6379/0
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/sante', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # Ingestion à usage unique : lit data/ (lecture seule) et envoie tout à l'API.
+  # Relancée à chaque « docker compose up » : sans effet si tout est déjà importé (0 insertion).
+  ingestion:
+    build: ./ingestion
+    container_name: queenbee-ingestion
+    restart: "no"
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      API_URL: http://api:8000
+      DATA_DIR: /data
+      TAILLE_LOT: "1000"
+    volumes:
+      - ./data:/data:ro
 
 volumes:
   mongo_data:
   redis_data:
+  postgres_data:
