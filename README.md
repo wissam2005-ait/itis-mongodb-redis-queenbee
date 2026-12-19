@@ -523,6 +523,7 @@ Le schéma PostgreSQL n'est créé que sur un volume vide. Après une modificati
 | `docs/modele_documents.md` | modèle des documents MongoDB (J1-05) |
 | `docs/dictionnaire.md` | dictionnaire de données (J1-08) |
 | `docs/rapport_complet.pdf` | rapport complet du projet : architecture, modèle de données, ingestion, index et performances (J1-07), gouvernance, limites |
+| `docs/presentation_queenbee.pptx` | présentation orale du projet (7 slides) |
 | `docs/captures.pdf`, `screenshots/` | captures d'écran de l'exécution (jour 1 et ingestion) |
 | `docs/livrable-1.pdf` | premier livrable |
 
